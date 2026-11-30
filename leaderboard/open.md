@@ -2,7 +2,7 @@
 
 > Open-weight models only, by Arena score.
 
-> Snapshot: 2026-11-29 | 32 models
+> Snapshot: 2026-11-30 | 32 models
 
 | # | Model | Org | License | Arena | Votes | Context | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -27,14 +27,14 @@
 | 19 | Qwen3.8 27B | Alibaba | Apache 2.0 | 1,435.0 | 37,444 | 1.0M | - |
 | 20 | MiniMax M3 | MiniMax | MiniMax Community License | 1,434.1 | 77,768 | 1.0M | - |
 | 21 | MiMo V2.5 | Xiaomi | MIT | 1,433.7 | 46,654 | - | - |
-| 22 | Nemotron 3 Ultra | NVIDIA | OpenMDW-1.1 | 1,426.8 | 11,354 | 262K | NEW |
-| 23 | Mistral Medium 3.5 | Mistral | Modified MIT | 1,426.3 | 11,621 | 262K | DOWN1 |
-| 24 | DeepSeek V3.2 | DeepSeek | MIT | 1,424.7 | 47,709 | 163K | DOWN1 |
-| 25 | GLM-4.6 | Z.AI | MIT | 1,424.4 | 35,630 | 202K | DOWN1 |
-| 26 | Mistral Large 4 | Mistral | Modified MIT | 1,423.5 | 10,705 | 1.0M | DOWN1 |
-| 27 | Nemotron 3.5 Super VL | NVIDIA | OpenMDW-1.1 | 1,414.8 | 4,036 | 1.0M | NEW |
-| 28 | Inkling 2 Small | Thinking Machines | Apache 2.0 | 1,412.2 | 2,682 | 1.0M | DOWN2 |
-| 29 | Inkling Small | Thinking Machines | Apache 2.0 | 1,405.2 | 37,427 | 524K | DOWN2 |
-| 30 | Qwen3 Coder 480B | Alibaba | Apache 2.0 | 1,387.4 | 25,143 | 262K | DOWN2 |
-| 31 | Qwen2.5 72B | Alibaba | Qwen | 1,302.8 | 39,406 | 32K | DOWN2 |
-| 32 | Qwen2.5 Coder 32B | Alibaba | Apache 2.0 | 1,270.6 | 5,432 | 32K | DOWN2 |
+| 22 | Nemotron 3 Ultra | NVIDIA | OpenMDW-1.1 | 1,426.8 | 11,354 | 262K | - |
+| 23 | Mistral Medium 3.5 | Mistral | Modified MIT | 1,426.3 | 11,621 | 262K | - |
+| 24 | DeepSeek V3.2 | DeepSeek | MIT | 1,424.7 | 47,709 | 163K | - |
+| 25 | GLM-4.6 | Z.AI | MIT | 1,424.4 | 35,630 | 202K | - |
+| 26 | Mistral Large 4 | Mistral | Modified MIT | 1,423.5 | 10,705 | 1.0M | - |
+| 27 | Nemotron 3.5 Super VL | NVIDIA | OpenMDW-1.1 | 1,414.8 | 4,036 | 1.0M | - |
+| 28 | Inkling 2 Small | Thinking Machines | Apache 2.0 | 1,412.2 | 2,682 | 1.0M | - |
+| 29 | Inkling Small | Thinking Machines | Apache 2.0 | 1,405.2 | 37,427 | 524K | - |
+| 30 | Qwen3 Coder 480B | Alibaba | Apache 2.0 | 1,387.4 | 25,143 | 262K | - |
+| 31 | Qwen2.5 72B | Alibaba | Qwen | 1,302.8 | 39,406 | 32K | - |
+| 32 | Qwen2.5 Coder 32B | Alibaba | Apache 2.0 | 1,270.6 | 5,432 | 32K | - |

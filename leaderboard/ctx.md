@@ -2,7 +2,7 @@
 
 > Sorted by maximum context window.
 
-> Snapshot: 2026-11-29 | 50 models
+> Snapshot: 2026-11-30 | 50 models
 
 | # | Model | Org | Weights | Context | Arena | Blended | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -39,7 +39,7 @@
 | 31 | Muse Ember | Meta | closed | 1.0M | - | $0.200 | - |
 | 32 | MiMo V2.6 Flash | Xiaomi | open | 1.0M | 1,448.3 | $0.175 | - |
 | 33 | Gemini 3.7 Flash | Google | closed | 1.0M | 1,489.7 | $1.50 | - |
-| 34 | GLM-5.3 Flash | Z.AI | open | 1.0M | 1,475.8 | $0.237 | - |
+| 34 | GLM-5.3 Flash | Z.AI | open | 1.0M | 1,475.8 | $0.164 | - |
 | 35 | MiniMax M3.1 Flash | MiniMax | open | 1.0M | - | $0.262 | - |
 | 36 | Gemini 3.1 Pro Preview | Google | closed | 1.0M | 1,486.7 | $4.50 | - |
 | 37 | Mistral Large 4 | Mistral | open | 1.0M | 1,423.5 | $1.05 | - |
