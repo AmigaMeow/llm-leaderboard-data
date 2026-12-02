@@ -2,7 +2,7 @@
 
 > Sorted by maximum context window.
 
-> Snapshot: 2026-11-30 | 50 models
+> Snapshot: 2026-12-02 | 50 models
 
 | # | Model | Org | Weights | Context | Arena | Blended | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -34,19 +34,19 @@
 | 26 | Muse Wonder | Meta | closed | 1.0M | 1,511.9 | $8.00 | - |
 | 27 | GLM-5.3 | Z.AI | open | 1.0M | 1,481.1 | $0.402 | - |
 | 28 | Kimi K3 | Moonshot AI | open | 1.0M | 1,487.9 | $4.14 | - |
-| 29 | GLM-5.2 | Z.AI | open | 1.0M | 1,475.2 | $1.71 | - |
+| 29 | GLM-5.2 | Z.AI | open | 1.0M | 1,475.2 | $1.46 | - |
 | 30 | Hy4 Preview | Tencent | open | 1.0M | - | $1.25 | - |
 | 31 | Muse Ember | Meta | closed | 1.0M | - | $0.200 | - |
 | 32 | MiMo V2.6 Flash | Xiaomi | open | 1.0M | 1,448.3 | $0.175 | - |
 | 33 | Gemini 3.7 Flash | Google | closed | 1.0M | 1,489.7 | $1.50 | - |
-| 34 | GLM-5.3 Flash | Z.AI | open | 1.0M | 1,475.8 | $0.164 | - |
+| 34 | GLM-5.3 Flash | Z.AI | open | 1.0M | 1,475.8 | $0.047 | - |
 | 35 | MiniMax M3.1 Flash | MiniMax | open | 1.0M | - | $0.262 | - |
 | 36 | Gemini 3.1 Pro Preview | Google | closed | 1.0M | 1,486.7 | $4.50 | - |
 | 37 | Mistral Large 4 | Mistral | open | 1.0M | 1,423.5 | $1.05 | - |
 | 38 | Muse Spark 1.2 | Meta | closed | 1.0M | 1,492.8 | $2.00 | - |
 | 39 | Muse Spark 1.1 | Meta | closed | 1.0M | 1,491.2 | $2.00 | - |
 | 40 | MiniMax M3 | MiniMax | open | 1.0M | 1,434.1 | $0.525 | - |
-| 41 | Nemotron 3.5 Super VL | NVIDIA | open | 1.0M | 1,414.8 | $0.225 | - |
+| 41 | Nemotron 3.5 Super VL | NVIDIA | open | 1.0M | 1,414.8 | $0.230 | - |
 | 42 | Inkling | Thinking Machines | open | 1.0M | 1,443.4 | $1.76 | - |
 | 43 | Gemini 3.6 Flash | Google | closed | 1.0M | 1,482.5 | $1.50 | - |
 | 44 | Gemini 3.5 Flash | Google | closed | 1.0M | 1,478.2 | $3.38 | - |
