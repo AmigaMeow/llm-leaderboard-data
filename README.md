@@ -1,13 +1,12 @@
 # 大模型排行榜 · LLM Leaderboard · 模型能力与成本对比
 
-> 📊 **每日自动更新**的大模型排行榜（LLM Leaderboard）：聚合 Arena 人类盲测偏好与 OpenRouter 定价，
+> 📊 **每日自动更新**的大模型排行榜（LLM Leaderboard）：聚合 arena.ai 智能体任务成功率、LMArena 文本盲测偏好与 OpenRouter 公开定价，帮助按真实能力与预算选型。
 >
 > 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-03**
 >
 > Hugging Face 镜像：[datasets/AmigaMeow/llm-leaderboard](https://huggingface.co/datasets/AmigaMeow/llm-leaderboard) —— 不用克隆，可直接 `load_dataset()` 读取
 >
-> ⚠️ 其中 **Arena 分数取自 LMArena 快照 2026-11-22**（上游自该日起未发布新快照）；
-> 定价、上下文长度与收录名单为每日抓取。
+> ℹ️ 上游基准日期：**智能体榜（arena.ai Agents）** 快照日期 **2026-12-02**；**LMArena 文本榜** 快照日期 **2026-11-22**；OpenRouter 定价、上下文长度与收录名单为每日同步。
 
 [![Daily Update](https://github.com/AmigaMeow/llm-leaderboard-data/actions/workflows/update.yml/badge.svg)](https://github.com/AmigaMeow/llm-leaderboard-data/actions/workflows/update.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -24,22 +23,25 @@
 | 指标 | 值 |
 |---|---:|
 | 收录模型 | **105** |
-| 有 Arena 评分 | 87 |
+| 有智能体（Agents）评分 | 59 |
+| 有 Arena 文本评分 | 87 |
 | 有定价数据 | 94 |
 | 开源权重 | 39 |
 | 覆盖厂商 | 23 |
-| 数据源 | lmarena ok | openrouter ok | arena_agents ok |
+| 数据源 | lmarena ok · openrouter ok · arena_agents ok |
 | 最近抓取 | 2026-12-03 |
-| Arena 榜发布日 | 2026-11-22 |
+| 智能体榜发布日 | 2026-12-02 |
+| Arena 文本榜发布日 | 2026-11-22 |
 
 厂商分布：OpenAI (16)、Anthropic (13)、Google (12)、Alibaba (12)、Meta (7)、Z.AI (7)
 
 ---
 
-## 榜单索引（5 个维度的模型对比）
+## 榜单索引（6 个维度的模型对比）
 
 | 榜单 | 说明 | 完整榜 |
 |---|---|---|
+| **Agents** | arena.ai task success rate (%) | [查看](leaderboard/agents.md) |
 | **Overall** | Arena human preference | [查看](leaderboard/all.md) |
 | **Pick by budget** | Strongest model in each price band | [查看](leaderboard/budget.md) |
 | **Lowest price** | Blended price ascending | [查看](leaderboard/price.md) |
@@ -58,7 +60,24 @@
 
 ---
 
-## 🏆 综合榜 Top 10：Arena 人类偏好评分的模型排名
+## 🤖 智能体榜 Top 10：arena.ai Agents 任务成功率（与官网默认主榜同步）
+
+| # | Model | Org | Variant | Success Rate | 95% CI | Sessions |
+|---:|:---|:---|:---|---:|:---:|---:|
+| 🥇 | Claude Fable 5.2 | Anthropic | max | **33.09%** | 29.4–36.8% | 9,116 |
+| 🥈 | Claude Opus 5.5 | Anthropic | max | **24.82%** | 22.1–27.6% | 9,930 |
+| 🥉 | Gemini 4 Neon | Google | xhigh | **21.11%** | 19.1–23.1% | 9,727 |
+| 4 | Gemini 4 Carbon | Google | high | **20.39%** | 19.4–21.4% | 50,225 |
+| 5 | GPT-6 Astra | OpenAI | max | **18.47%** | 15.8–21.1% | 11,723 |
+| 6 | Claude Sonnet 5.5 | Anthropic | max | **18.21%** | 14.5–21.9% | 6,163 |
+| 7 | Claude Fable 5.1 | Anthropic | max | **17.14%** | 14.3–20.0% | 11,613 |
+| 8 | Gemini 4 Hydrogen | Google | xhigh | **16.03%** | 14.2–17.9% | 12,088 |
+| 9 | GPT-6.2 Astra | OpenAI | max | **14.53%** | 11.4–17.7% | 7,913 |
+| 10 | GPT-6.1 Sol | OpenAI | max | **13.77%** | 12.2–15.3% | 24,665 |
+
+[→ 完整智能体榜](leaderboard/agents.md)
+
+## 🏆 文本综合榜 Top 10：LMArena 人类偏好评分的模型排名
 
 | # | Model | Org | Arena | Votes |
 |---:|:---|:---|---:|---:|
@@ -111,7 +130,8 @@
 
 ## 数据说明
 
-- **Arena 分数**：LMArena 人类盲测的 Bradley-Terry 评分，附 95% 置信区间。两个模型的区间重叠时，名次差异不必过度解读。
+- **智能体成功率（Agents）**：来自 `arena.ai` Agents 基准（CC BY 4.0），衡量复杂多步工具调用与任务完成成功率（%），附 95% 置信区间与测试会话数。
+- **Arena 文本分数**：LMArena 人类盲测的 Bradley-Terry 评分，附 95% 置信区间。两个模型的区间重叠时，名次差异不必过度解读。
 - **票数**：参与投票的样本量。票数越高，分数越稳定。
 - **价格**：OpenRouter 公开定价，单位美元 / 百万 token；混合价格按输入:输出 = 3:1 加权。
 - **涨跌**：与上一份快照的名次对比。NEW = 新进榜。
@@ -143,6 +163,7 @@
 | [llm-benchmark-leaderboard](https://github.com/AmigaMeow/llm-benchmark-leaderboard) | 自托管的排行榜程序（PHP + 无数据库依赖），可基于本仓库的数据自行部署 |
 | [cpu-benchmark-leaderboard](https://github.com/AmigaMeow/cpu-benchmark-leaderboard) | 自托管的 CPU 性能天梯榜 |
 | [17nas.com/llm-leaderboard.php](https://17nas.com/llm-leaderboard.php) | 在线版榜单（含更多维度与历史趋势） |
+| [17nas-ipv6-dataset](https://github.com/AmigaMeow/17nas-ipv6-dataset) | 17NAS 全球及中国大陆 IPv6 可达性每日同步开放数据集（CC BY 4.0） |
 
 ## 许可与数据条款
 

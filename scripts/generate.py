@@ -91,6 +91,9 @@ def delta_cell(cur, prev):
         return "DOWN%d" % abs(d)
     return "-"
 
+def view_agents(models):
+    return [m for m in models if m.get("agent_score") is not None], lambda m: float(m["agent_score"])
+
 def view_all(models):
     return [m for m in models if m.get("arena_score") is not None], lambda m: m["arena_score"]
 
@@ -135,6 +138,7 @@ def view_open(models):
     return [m for m in models if m.get("open_weights") and m.get("arena_score") is not None], lambda m: m["arena_score"]
 
 VIEWS = [
+    ("agents", "Agents (arena.ai task success rate)", view_agents, "arena.ai Agents task success rate (%) with 95% CI, CC BY 4.0."),
     ("all",   "Overall (Arena human preference)", view_all,   "LMArena Bradley-Terry score."),
     ("budget", "Pick by budget", view_budget,
      "Strongest model in each price band. 'Gap to #1' shows how many Arena points you give up versus the top model overall."),
@@ -144,6 +148,7 @@ VIEWS = [
 ]
 
 COLS = {
+    "agents": ["#", "Model", "Org", "Variant", "Success Rate", "95% CI", "Sessions", "Change"],
     "all":   ["#", "Model", "Org", "Weights", "Arena", "95% CI", "Votes", "Change"],
     "budget": ["Budget", "Strongest model", "Org", "Weights", "Arena", "Gap to #1", "Blended price"],
     "price": ["#", "Model", "Org", "Weights", "Blended", "Input", "Output", "Change"],
@@ -197,7 +202,13 @@ def render_view(key, title, fn, desc, models, prev_ranks, limit):
         org = m.get("org") or "-"
         w = weights(m)
         dl = delta_cell(i, prev.get(m.get("id")))
-        if key == "all":
+        if key == "agents":
+            ci = "-"
+            if m.get("agent_ci_low") is not None and m.get("agent_ci_high") is not None:
+                ci = "%.1f%% ~ %.1f%%" % (float(m["agent_ci_low"]), float(m["agent_ci_high"]))
+            sc = "%.2f%%" % float(m["agent_score"]) if m.get("agent_score") is not None else "-"
+            row = [rank_txt, name, org, m.get("agent_variant") or "-", sc, ci, integer(m.get("agent_sessions")), dl]
+        elif key == "all":
             ci = "-"
             if m.get("arena_ci_low") is not None and m.get("arena_ci_high") is not None:
                 ci = "%.0f ~ %.0f" % (m["arena_ci_low"], m["arena_ci_high"])

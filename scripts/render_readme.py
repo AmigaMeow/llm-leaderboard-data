@@ -65,6 +65,7 @@ def ctxt(cl):
     return str(cl)
 
 VIEW_META = [
+    ("agents","Agents",       "arena.ai task success rate (%)", "agent_score"),
     ("all",   "Overall",      "Arena human preference",        "arena_score"),
     ("budget","Pick by budget","Strongest model in each price band", None),
     ("price", "Lowest price", "Blended price ascending",       None),
@@ -82,11 +83,11 @@ def top_rows(models, key, n=10):
         rows = [m for m in models if m.get("open_weights") and m.get("arena_score") is not None]
         rows.sort(key=lambda m: m["arena_score"], reverse=True)
     else:
-        f = {"all": "arena_score", "ctx": "context_length"}.get(key)
+        f = {"agents": "agent_score", "all": "arena_score", "ctx": "context_length"}.get(key)
         if f is None:
             return []
         rows = [m for m in models if m.get(f) is not None]
-        rows.sort(key=lambda m: m[f], reverse=True)
+        rows.sort(key=lambda m: float(m[f]), reverse=True)
     return rows[:n]
 
 def render_top(models, key, limit=10):
@@ -103,6 +104,17 @@ def render_top(models, key, limit=10):
                 band_label(lo, hi), m.get("display_name"), m.get("org"),
                 "open" if m.get("open_weights") else "closed",
                 num(m.get("arena_score")), ("%.1f" % gap) if gap > 0 else "—", money(bp(m))))
+    elif key == "agents":
+        out.append("| # | Model | Org | Variant | Success Rate | 95% CI | Sessions |")
+        out.append("|---:|:---|:---|:---|---:|:---:|---:|")
+        for i, m in enumerate(rows, 1):
+            ci = "-"
+            if m.get("agent_ci_low") is not None and m.get("agent_ci_high") is not None:
+                ci = "%.1f–%.1f%%" % (float(m["agent_ci_low"]), float(m["agent_ci_high"]))
+            sc = "%.2f%%" % float(m["agent_score"]) if m.get("agent_score") is not None else "-"
+            out.append("| %s | %s | %s | %s | **%s** | %s | %s |" % (
+                MEDALS.get(i, i), m.get("display_name"), m.get("org") or "-",
+                m.get("agent_variant") or "-", sc, ci, integer(m.get("agent_sessions"))))
     elif key == "ctx":
         out.append("| # | Model | Org | Context | Arena | Blended |")
         out.append("|---:|:---|:---|---:|---:|---:|")
@@ -139,7 +151,10 @@ def main():
     # 误读为「分数每天在变」，所以这里显式分开标注。
     _lm = srcs.get("lmarena") if isinstance(srcs, dict) else None
     arena_pub = str((_lm.get("publish_date") if isinstance(_lm, dict) else "") or "").strip()
+    _ag = srcs.get("arena_agents") if isinstance(srcs, dict) else None
+    agents_pub = str((_ag.get("publish_date") if isinstance(_ag, dict) else "") or "").strip()
     n_open = sum(1 for m in models if m.get("open_weights"))
+    n_agents = sum(1 for m in models if m.get("agent_score") is not None)
     n_arena = sum(1 for m in models if m.get("arena_score") is not None)
     n_price = sum(1 for m in models if bp(m) is not None)
     orgs = {}
@@ -147,22 +162,27 @@ def main():
         k = m.get("org") or "?"
         orgs[k] = orgs.get(k, 0) + 1
     top_orgs = sorted(orgs.items(), key=lambda kv: -kv[1])[:6]
-    src_txt = " | ".join("%s %s" % (k, "ok" if (v.get("ok") if isinstance(v, dict) else v) else "fail") for k, v in srcs.items())
+    # Use middle-dot separator (NEVER raw `|`, which breaks 2-column Markdown tables!)
+    src_txt = " · ".join("%s %s" % (k, "ok" if (v.get("ok") if isinstance(v, dict) else v) else "fail") for k, v in srcs.items())
 
     nl = chr(10)
     r = []
     r.append("# 大模型排行榜 · LLM Leaderboard · 模型能力与成本对比")
     r.append("")
-    r.append("> 📊 **每日自动更新**的大模型排行榜（LLM Leaderboard）：聚合 Arena 人类盲测偏好与 OpenRouter 定价，")
+    r.append("> 📊 **每日自动更新**的大模型排行榜（LLM Leaderboard）：聚合 arena.ai 智能体任务成功率、LMArena 文本盲测偏好与 OpenRouter 公开定价，帮助按真实能力与预算选型。")
     r.append(">")
     r.append("> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **" + date + "**")
     r.append(">")
     r.append("> Hugging Face 镜像：[datasets/AmigaMeow/llm-leaderboard](https://huggingface.co/datasets/AmigaMeow/llm-leaderboard)"
              " —— 不用克隆，可直接 `load_dataset()` 读取")
+    notes = []
+    if agents_pub:
+        notes.append("**智能体榜（arena.ai Agents）** 快照日期 **" + agents_pub + "**")
     if arena_pub:
+        notes.append("**LMArena 文本榜** 快照日期 **" + arena_pub + "**")
+    if notes:
         r.append(">")
-        r.append("> ⚠️ 其中 **Arena 分数取自 LMArena 快照 " + arena_pub + "**（上游自该日起未发布新快照）；")
-        r.append("> 定价、上下文长度与收录名单为每日抓取。")
+        r.append("> ℹ️ 上游基准日期：" + "；".join(notes) + "；OpenRouter 定价、上下文长度与收录名单为每日同步。")
     r.append("")
     r.append("[![Daily Update](https://github.com/%s/actions/workflows/update.yml/badge.svg)](https://github.com/%s/actions/workflows/update.yml)" % (args.repo, args.repo))
     r.append("[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)");
@@ -179,20 +199,24 @@ def main():
     r.append("| 指标 | 值 |")
     r.append("|---|---:|")
     r.append("| 收录模型 | **%d** |" % len(models))
-    r.append("| 有 Arena 评分 | %d |" % n_arena)
+    if n_agents:
+        r.append("| 有智能体（Agents）评分 | %d |" % n_agents)
+    r.append("| 有 Arena 文本评分 | %d |" % n_arena)
     r.append("| 有定价数据 | %d |" % n_price)
     r.append("| 开源权重 | %d |" % n_open)
     r.append("| 覆盖厂商 | %d |" % len(orgs))
     r.append("| 数据源 | %s |" % src_txt)
     r.append("| 最近抓取 | %s |" % date)
+    if agents_pub:
+        r.append("| 智能体榜发布日 | %s |" % agents_pub)
     if arena_pub:
-        r.append("| Arena 榜发布日 | %s |" % arena_pub)
+        r.append("| Arena 文本榜发布日 | %s |" % arena_pub)
     r.append("")
     r.append("厂商分布：" + "、".join("%s (%d)" % (k, v) for k, v in top_orgs))
     r.append("")
     r.append("---")
     r.append("")
-    r.append("## 榜单索引（5 个维度的模型对比）")
+    r.append("## 榜单索引（6 个维度的模型对比）")
     r.append("")
     r.append("| 榜单 | 说明 | 完整榜 |")
     r.append("|---|---|---|")
@@ -211,7 +235,14 @@ def main():
     r.append("")
     r.append("---")
     r.append("")
-    r.append("## 🏆 综合榜 Top 10：Arena 人类偏好评分的模型排名")
+    if n_agents:
+        r.append("## 🤖 智能体榜 Top 10：arena.ai Agents 任务成功率（与官网默认主榜同步）")
+        r.append("")
+        r.append(render_top(models, "agents", 10))
+        r.append("")
+        r.append("[→ 完整智能体榜](leaderboard/agents.md)")
+        r.append("")
+    r.append("## 🏆 文本综合榜 Top 10：LMArena 人类偏好评分的模型排名")
     r.append("")
     r.append(render_top(models, "all", 10))
     r.append("")
@@ -235,7 +266,8 @@ def main():
     r.append("")
     r.append("## 数据说明")
     r.append("")
-    r.append("- **Arena 分数**：LMArena 人类盲测的 Bradley-Terry 评分，附 95% 置信区间。两个模型的区间重叠时，名次差异不必过度解读。")
+    r.append("- **智能体成功率（Agents）**：来自 `arena.ai` Agents 基准（CC BY 4.0），衡量复杂多步工具调用与任务完成成功率（%），附 95% 置信区间与测试会话数。")
+    r.append("- **Arena 文本分数**：LMArena 人类盲测的 Bradley-Terry 评分，附 95% 置信区间。两个模型的区间重叠时，名次差异不必过度解读。")
     r.append("- **票数**：参与投票的样本量。票数越高，分数越稳定。")
     r.append("- **价格**：OpenRouter 公开定价，单位美元 / 百万 token；混合价格按输入:输出 = 3:1 加权。")
     r.append("- **涨跌**：与上一份快照的名次对比。NEW = 新进榜。")
@@ -267,6 +299,7 @@ def main():
     r.append("| [llm-benchmark-leaderboard](https://github.com/AmigaMeow/llm-benchmark-leaderboard) | 自托管的排行榜程序（PHP + 无数据库依赖），可基于本仓库的数据自行部署 |")
     r.append("| [cpu-benchmark-leaderboard](https://github.com/AmigaMeow/cpu-benchmark-leaderboard) | 自托管的 CPU 性能天梯榜 |")
     r.append("| [17nas.com/llm-leaderboard.php](https://17nas.com/llm-leaderboard.php) | 在线版榜单（含更多维度与历史趋势） |")
+    r.append("| [17nas-ipv6-dataset](https://github.com/AmigaMeow/17nas-ipv6-dataset) | 17NAS 全球及中国大陆 IPv6 可达性每日同步开放数据集（CC BY 4.0） |")
     r.append("")
     r.append("## 许可与数据条款")
     r.append("")
