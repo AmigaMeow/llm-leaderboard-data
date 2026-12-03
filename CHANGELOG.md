@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-03
+
+- 收录模型 **105** 个（开源权重 39）
+- 数据源：lmarena ok／openrouter ok／arena_agents ok
+- 新进榜：Amazon Ergo、Ling 3.1 Flash 1019
+- Arena 榜首：**Gemini 4 Carbon**（1,526.5，4,255 票）
+
 ## 2026-12-02
 
 - 收录模型 **104** 个（开源权重 39）

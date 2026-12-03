@@ -2,7 +2,7 @@
 
 > 📊 **每日自动更新**的大模型排行榜（LLM Leaderboard）：聚合 Arena 人类盲测偏好与 OpenRouter 定价，
 >
-> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-02**
+> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-03**
 >
 > Hugging Face 镜像：[datasets/AmigaMeow/llm-leaderboard](https://huggingface.co/datasets/AmigaMeow/llm-leaderboard) —— 不用克隆，可直接 `load_dataset()` 读取
 >
@@ -23,13 +23,13 @@
 
 | 指标 | 值 |
 |---|---:|
-| 收录模型 | **104** |
+| 收录模型 | **105** |
 | 有 Arena 评分 | 87 |
-| 有定价数据 | 96 |
+| 有定价数据 | 94 |
 | 开源权重 | 39 |
-| 覆盖厂商 | 22 |
+| 覆盖厂商 | 23 |
 | 数据源 | lmarena ok | openrouter ok | arena_agents ok |
-| 最近抓取 | 2026-12-02 |
+| 最近抓取 | 2026-12-03 |
 | Arena 榜发布日 | 2026-11-22 |
 
 厂商分布：OpenAI (16)、Anthropic (13)、Google (12)、Alibaba (12)、Meta (7)、Z.AI (7)
@@ -81,12 +81,11 @@
 
 | Budget | Strongest model | Org | Weights | Arena | Gap to #1 | Price |
 |:---|:---|:---|:---|---:|---:|---:|
-| $0.00–0.10 | GLM-5.3 Flash | Z.AI | open | 1,475.8 | 50.7 | $0.047 |
-| $0.10–0.25 | DeepSeek V4.1 Flash | DeepSeek | open | 1,474.4 | 52.1 | $0.180 |
+| $0.10–0.25 | GLM-5.3 Flash | Z.AI | open | 1,475.8 | 50.7 | $0.237 |
 | $0.25–0.50 | GLM-5.3 | Z.AI | open | 1,481.1 | 45.4 | $0.402 |
 | $0.50–1.00 | MiMo V2.6 Pro | Xiaomi | open | 1,481.3 | 45.2 | $0.544 |
 | $1.00–3.00 | Gemini 3.8 Flash | Google | closed | 1,498.0 | 28.5 | $1.65 |
-| $3.00–10.00 | Gemini 4 Carbon | Google | closed | 1,526.5 | — | $4.00 |
+| $3.00–10.00 | Gemini 4 Carbon | Google | closed | 1,526.5 | — | $8.00 |
 | $10+ | Claude Fable 5 | Anthropic | closed | 1,504.1 | 22.4 | $20.00 |
 
 [→ 完整预算榜](leaderboard/budget.md)
@@ -98,11 +97,11 @@
 | 🥇 | Grok 4.20 | xAI | 2.0M | - | $1.56 |
 | 🥈 | GPT-6 Astra | OpenAI | 1.1M | 1,475.4 | $20.00 |
 | 🥉 | GPT-6.2 Astra | OpenAI | 1.1M | 1,466.7 | $16.00 |
-| 4 | GPT-6.2 Sol | OpenAI | 1.1M | 1,463.7 | $4.00 |
-| 5 | GPT-6.1 Sol | OpenAI | 1.1M | 1,481.9 | $4.00 |
-| 6 | GPT-6.1 Terra | OpenAI | 1.1M | 1,473.9 | $2.00 |
+| 4 | GPT-6.1 Sol | OpenAI | 1.1M | 1,481.9 | $4.00 |
+| 5 | GPT-6.1 Terra | OpenAI | 1.1M | 1,473.9 | $2.00 |
+| 6 | GPT-6.2 Sol | OpenAI | 1.1M | 1,463.7 | $4.00 |
 | 7 | GPT-6 Sol | OpenAI | 1.1M | 1,457.9 | $4.00 |
-| 8 | GPT-5.6 Sol | OpenAI | 1.1M | 1,485.2 | $8.00 |
+| 8 | GPT-5.6 Sol | OpenAI | 1.1M | 1,485.2 | $11.25 |
 | 9 | GPT-6 Luna | OpenAI | 1.1M | 1,443.0 | $0.200 |
 | 10 | GPT-5.6 Terra | OpenAI | 1.1M | 1,468.1 | $4.50 |
 
