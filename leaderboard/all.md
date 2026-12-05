@@ -2,7 +2,7 @@
 
 > LMArena Bradley-Terry score.
 
-> Snapshot: 2026-12-04 | 50 models
+> Snapshot: 2026-12-05 | 50 models
 
 | # | Model | Org | Weights | Arena | 95% CI | Votes | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -34,8 +34,8 @@
 | 26 | GPT-6.1 Sol | OpenAI | closed | 1,481.9 | 1476 ~ 1488 | 16,525 | - |
 | 27 | Claude Opus 4.8 | Anthropic | closed | 1,481.9 | 1478 ~ 1486 | 62,886 | - |
 | 28 | MiMo V2.6 Pro | Xiaomi | open | 1,481.3 | 1472 ~ 1491 | 4,047 | - |
-| 29 | GPT-5.5 | OpenAI | closed | 1,481.1 | 1477 ~ 1485 | 68,052 | UP1 |
-| 30 | GLM-5.3 | Z.AI | open | 1,481.1 | 1477 ~ 1486 | 35,486 | DOWN1 |
+| 29 | GLM-5.3 | Z.AI | open | 1,481.1 | 1477 ~ 1486 | 35,486 | UP1 |
+| 30 | GPT-5.5 | OpenAI | closed | 1,481.1 | 1477 ~ 1485 | 68,052 | DOWN1 |
 | 31 | Gemini 3.5 Flash | Google | closed | 1,478.2 | 1474 ~ 1482 | 47,406 | - |
 | 32 | GLM-5.3 Flash | Z.AI | open | 1,475.8 | 1472 ~ 1480 | 57,426 | - |
 | 33 | GPT-6 Astra | OpenAI | closed | 1,475.4 | 1470 ~ 1481 | 21,568 | - |

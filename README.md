@@ -2,11 +2,11 @@
 
 > 📊 **每日自动更新**的大模型排行榜（LLM Leaderboard）：聚合 arena.ai 智能体任务成功率、LMArena 文本盲测偏好与 OpenRouter 公开定价，帮助按真实能力与预算选型。
 >
-> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-04**
+> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-05**
 >
 > Hugging Face 镜像：[datasets/AmigaMeow/llm-leaderboard](https://huggingface.co/datasets/AmigaMeow/llm-leaderboard) —— 不用克隆，可直接 `load_dataset()` 读取
 >
-> ℹ️ 上游基准日期：**智能体榜（arena.ai Agents）** 快照日期 **2026-12-03**；**LMArena 文本榜** 快照日期 **2026-11-22**；OpenRouter 定价、上下文长度与收录名单为每日同步。
+> ℹ️ 上游基准日期：**智能体榜（arena.ai Agents）** 快照日期 **2026-12-04**；**LMArena 文本榜** 快照日期 **2026-11-22**；OpenRouter 定价、上下文长度与收录名单为每日同步。
 
 [![Daily Update](https://github.com/AmigaMeow/llm-leaderboard-data/actions/workflows/update.yml/badge.svg)](https://github.com/AmigaMeow/llm-leaderboard-data/actions/workflows/update.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -22,15 +22,15 @@
 
 | 指标 | 值 |
 |---|---:|
-| 收录模型 | **106** |
-| 有智能体（Agents）评分 | 65 |
+| 收录模型 | **107** |
+| 有智能体（Agents）评分 | 66 |
 | 有 Arena 文本评分 | 87 |
-| 有定价数据 | 95 |
-| 开源权重 | 40 |
+| 有定价数据 | 96 |
+| 开源权重 | 41 |
 | 覆盖厂商 | 23 |
 | 数据源 | lmarena ok · openrouter ok · arena_agents ok |
-| 最近抓取 | 2026-12-04 |
-| 智能体榜发布日 | 2026-12-03 |
+| 最近抓取 | 2026-12-05 |
+| 智能体榜发布日 | 2026-12-04 |
 | Arena 文本榜发布日 | 2026-11-22 |
 
 厂商分布：OpenAI (16)、Anthropic (13)、Google (12)、Alibaba (12)、Z.AI (8)、Meta (7)
@@ -64,16 +64,16 @@
 
 | # | Model | Org | Variant | Success Rate | 95% CI | Sessions |
 |---:|:---|:---|:---|---:|:---:|---:|
-| 🥇 | Claude Fable 5.2 | Anthropic | max | **33.46%** | 29.8–37.2% | 9,136 |
-| 🥈 | Claude Opus 5.5 | Anthropic | max | **25.00%** | 22.3–27.8% | 9,966 |
-| 🥉 | Gemini 4 Neon | Google | xhigh | **21.26%** | 19.2–23.3% | 9,721 |
-| 4 | Gemini 4 Carbon | Google | high | **20.45%** | 19.5–21.4% | 50,204 |
-| 5 | GPT-6 Astra | OpenAI | max | **18.26%** | 15.6–21.0% | 11,744 |
-| 6 | Claude Sonnet 5.5 | Anthropic | max | **17.99%** | 14.2–21.8% | 6,171 |
-| 7 | Claude Fable 5.1 | Anthropic | max | **17.15%** | 14.3–19.9% | 11,628 |
-| 8 | Gemini 4 Hydrogen | Google | xhigh | **16.18%** | 14.3–18.0% | 12,079 |
-| 9 | GPT-6.2 Astra | OpenAI | max | **14.36%** | 11.2–17.5% | 7,930 |
-| 10 | GPT-6.1 Sol | OpenAI | max | **13.76%** | 12.2–15.3% | 24,734 |
+| 🥇 | Claude Fable 5.2 | Anthropic | max | **33.41%** | 29.8–37.1% | 9,146 |
+| 🥈 | Claude Opus 5.5 | Anthropic | max | **24.71%** | 22.0–27.4% | 9,976 |
+| 🥉 | Gemini 4 Neon | Google | xhigh | **21.31%** | 19.3–23.3% | 9,712 |
+| 4 | Gemini 4 Carbon | Google | high | **20.42%** | 19.4–21.4% | 50,167 |
+| 5 | GPT-6 Astra | OpenAI | max | **18.12%** | 15.4–20.8% | 11,757 |
+| 6 | Claude Sonnet 5.5 | Anthropic | max | **18.05%** | 14.2–21.9% | 6,177 |
+| 7 | Claude Fable 5.1 | Anthropic | max | **17.17%** | 14.4–20.0% | 11,627 |
+| 8 | Gemini 4 Hydrogen | Google | xhigh | **16.16%** | 14.3–18.0% | 12,077 |
+| 9 | GPT-6.1 Sol | OpenAI | max | **13.72%** | 12.2–15.3% | 24,752 |
+| 10 | GPT-6.2 Astra | OpenAI | max | **13.55%** | 10.4–16.7% | 7,937 |
 
 [→ 完整智能体榜](leaderboard/agents.md)
 
@@ -115,8 +115,8 @@
 |---:|:---|:---|---:|---:|---:|
 | 🥇 | Grok 4.20 | xAI | 2.0M | - | $1.56 |
 | 🥈 | GPT-6 Astra | OpenAI | 1.1M | 1,475.4 | $20.00 |
-| 🥉 | GPT-6.2 Astra | OpenAI | 1.1M | 1,466.7 | $16.00 |
-| 4 | GPT-6.1 Sol | OpenAI | 1.1M | 1,481.9 | $4.00 |
+| 🥉 | GPT-6.1 Sol | OpenAI | 1.1M | 1,481.9 | $4.00 |
+| 4 | GPT-6.2 Astra | OpenAI | 1.1M | 1,466.7 | $16.00 |
 | 5 | GPT-6.1 Terra | OpenAI | 1.1M | 1,473.9 | $2.00 |
 | 6 | GPT-6.2 Sol | OpenAI | 1.1M | 1,463.7 | $4.00 |
 | 7 | GPT-6 Sol | OpenAI | 1.1M | 1,457.9 | $4.00 |

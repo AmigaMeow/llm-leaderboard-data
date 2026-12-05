@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-05
+
+- 收录模型 **107** 个（开源权重 41）
+- 数据源：lmarena ok／openrouter ok／arena_agents ok
+- 新进榜：MiniMax-M4
+- Arena 榜首：**Gemini 4 Carbon**（1,526.5，4,255 票）
+
 ## 2026-12-04
 
 - 收录模型 **106** 个（开源权重 40）
