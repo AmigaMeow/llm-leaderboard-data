@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T06:20:04+00:00",
- "date": "2026-12-05",
+ "generated_at": "2026-12-06T06:20:03+00:00",
+ "date": "2026-12-06",
  "schema_version": 2,
  "sources": {
   "lmarena": {
@@ -19,7 +19,7 @@
    "metric": "task success rate (%)"
   }
  },
- "count": 107,
+ "count": 108,
  "models": [
   {
    "id": "anthropic/claude-fable-5.2",
@@ -473,7 +473,7 @@
    "arena_votes": 7378,
    "arena_rank": 27,
    "price_in": 0.253,
-   "price_out": 8.8,
+   "price_out": 8.1,
    "context_length": 1048576,
    "listed_at_iso": "2026-10-23",
    "agent_score": 4.58,
@@ -956,8 +956,8 @@
    "arena_ci_high": 1470.3,
    "arena_votes": 9529,
    "arena_rank": 65,
-   "price_in": 0.4429,
-   "price_out": 1.5356,
+   "price_in": 0.89,
+   "price_out": 1.5069,
    "context_length": 1048576,
    "listed_at_iso": "2026-08-12",
    "agent_score": -2.66,
@@ -1044,8 +1044,8 @@
    "arena_ci_high": 1480.1,
    "arena_votes": 57426,
    "arena_rank": 37,
-   "price_in": 0.15,
-   "price_out": 0.5,
+   "price_in": 0.225,
+   "price_out": 0.75,
    "context_length": 1048576,
    "listed_at_iso": "2026-08-26",
    "agent_score": -5.25,
@@ -2002,6 +2002,22 @@
    "listed_at_iso": "2025-07-09"
   },
   {
+   "id": "inclusionai/ling-3-2-flash",
+   "display_name": "Ling 3.2 Flash",
+   "org": "InclusionAI",
+   "license": null,
+   "open_weights": null,
+   "arena_score": null,
+   "arena_ci_low": null,
+   "arena_ci_high": null,
+   "arena_votes": null,
+   "arena_rank": null,
+   "price_in": null,
+   "price_out": null,
+   "context_length": null,
+   "listed_at_iso": null
+  },
+  {
    "id": "inclusionai/ling-3.1-flash",
    "display_name": "Ling 3.1 Flash 1019",
    "org": "InclusionAI",
@@ -2028,10 +2044,10 @@
    "arena_ci_high": null,
    "arena_votes": null,
    "arena_rank": null,
-   "price_in": 2,
-   "price_out": 6,
-   "context_length": 128000,
-   "listed_at_iso": "2024-02-26"
+   "price_in": null,
+   "price_out": null,
+   "context_length": null,
+   "listed_at_iso": null
   },
   {
    "id": "moonshotai/kimi-k2.7-code",
