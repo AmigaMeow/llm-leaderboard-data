@@ -2,7 +2,7 @@
 
 > 📊 **每日自动更新**的大模型排行榜（LLM Leaderboard）：聚合 arena.ai 智能体任务成功率、LMArena 文本盲测偏好与 OpenRouter 公开定价，帮助按真实能力与预算选型。
 >
-> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-06**
+> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-07**
 >
 > Hugging Face 镜像：[datasets/AmigaMeow/llm-leaderboard](https://huggingface.co/datasets/AmigaMeow/llm-leaderboard) —— 不用克隆，可直接 `load_dataset()` 读取
 >
@@ -29,7 +29,7 @@
 | 开源权重 | 41 |
 | 覆盖厂商 | 23 |
 | 数据源 | lmarena ok · openrouter ok · arena_agents ok |
-| 最近抓取 | 2026-12-06 |
+| 最近抓取 | 2026-12-07 |
 | 智能体榜发布日 | 2026-12-04 |
 | Arena 文本榜发布日 | 2026-11-22 |
 
@@ -100,6 +100,7 @@
 
 | Budget | Strongest model | Org | Weights | Arena | Gap to #1 | Price |
 |:---|:---|:---|:---|---:|---:|---:|
+| $0.00–0.10 | GLM-5.3 Flash | Z.AI | open | 1,475.8 | 50.7 | $0.047 |
 | $0.10–0.25 | DeepSeek V4.1 Flash | DeepSeek | open | 1,474.4 | 52.1 | $0.158 |
 | $0.25–0.50 | GLM-5.3 | Z.AI | open | 1,481.1 | 45.4 | $0.402 |
 | $0.50–1.00 | MiMo V2.6 Pro | Xiaomi | open | 1,481.3 | 45.2 | $0.544 |
@@ -120,7 +121,7 @@
 | 5 | GPT-6.1 Terra | OpenAI | 1.1M | 1,473.9 | $2.00 |
 | 6 | GPT-6.2 Sol | OpenAI | 1.1M | 1,463.7 | $4.00 |
 | 7 | GPT-6 Sol | OpenAI | 1.1M | 1,457.9 | $4.00 |
-| 8 | GPT-5.6 Sol | OpenAI | 1.1M | 1,485.2 | $11.25 |
+| 8 | GPT-5.6 Sol | OpenAI | 1.1M | 1,485.2 | $12.38 |
 | 9 | GPT-6 Luna | OpenAI | 1.1M | 1,443.0 | $0.200 |
 | 10 | GPT-5.5 | OpenAI | 1.1M | 1,481.1 | $11.25 |
 

@@ -2,27 +2,27 @@
 
 > Sorted by blended price ascending.
 
-> Snapshot: 2026-12-06 | 50 models
+> Snapshot: 2026-12-07 | 50 models
 
 | # | Model | Org | Weights | Blended | Input | Output | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
-| 🥇 | DeepSeek V4 Flash | DeepSeek | open | $0.113 | $0.090 | $0.180 | - |
-| 🥈 | DeepSeek V4.1 Flash | DeepSeek | open | $0.158 | $0.050 | $0.480 | - |
-| 🥉 | MiMo V2.6 Flash | Xiaomi | open | $0.175 | $0.140 | $0.280 | - |
-| 4 | Claude Haiku 5.5 | Anthropic | closed | $0.200 | $0.100 | $0.500 | - |
-| 5 | GPT-6 Luna | OpenAI | closed | $0.200 | $0.100 | $0.500 | - |
-| 6 | Muse Ember | Meta | closed | $0.200 | $0.100 | $0.500 | - |
-| 7 | Qwen3.8 Flash Next | Alibaba | open | $0.230 | $0.150 | $0.470 | - |
-| 8 | Nemotron 3.5 Super VL | NVIDIA | open | $0.230 | $0.150 | $0.470 | - |
-| 9 | Hy3 | Tencent | open | $0.231 | $0.132 | $0.528 | - |
-| 10 | Inkling 2 Small | Thinking Machines | open | $0.237 | $0.150 | $0.500 | - |
-| 11 | MiniMax M3.1 Flash | MiniMax | open | $0.262 | $0.150 | $0.600 | UP1 |
-| 12 | Solar Pro 4 | Upstage | closed | $0.262 | $0.150 | $0.600 | UP1 |
-| 13 | Cydonia 24B V4.1 (无审查 / 创作破限) | TheDrummer | open | $0.350 | $0.300 | $0.500 | UP1 |
-| 14 | GLM-5.3 Flash | Z.AI | open | $0.356 | $0.225 | $0.750 | DOWN3 |
-| 15 | Qwen2.5 72B | Alibaba | open | $0.370 | $0.360 | $0.400 | - |
-| 16 | Dolphin Mistral 24B (Venice Uncensored / 破限版) | Venice | open | $0.375 | $0.200 | $0.900 | - |
-| 17 | DeepSeek V3.2 | DeepSeek | open | $0.394 | $0.259 | $0.800 | - |
+| 🥇 | GLM-5.3 Flash | Z.AI | open | $0.047 | $0.036 | $0.082 | UP13 |
+| 🥈 | DeepSeek V4 Flash | DeepSeek | open | $0.113 | $0.090 | $0.180 | DOWN1 |
+| 🥉 | DeepSeek V4.1 Flash | DeepSeek | open | $0.158 | $0.050 | $0.480 | DOWN1 |
+| 4 | MiMo V2.6 Flash | Xiaomi | open | $0.175 | $0.140 | $0.280 | DOWN1 |
+| 5 | Claude Haiku 5.5 | Anthropic | closed | $0.200 | $0.100 | $0.500 | DOWN1 |
+| 6 | GPT-6 Luna | OpenAI | closed | $0.200 | $0.100 | $0.500 | DOWN1 |
+| 7 | Muse Ember | Meta | closed | $0.200 | $0.100 | $0.500 | DOWN1 |
+| 8 | Qwen3.8 Flash Next | Alibaba | open | $0.230 | $0.150 | $0.470 | DOWN1 |
+| 9 | Nemotron 3.5 Super VL | NVIDIA | open | $0.230 | $0.150 | $0.470 | DOWN1 |
+| 10 | Hy3 | Tencent | open | $0.231 | $0.132 | $0.528 | DOWN1 |
+| 11 | Inkling 2 Small | Thinking Machines | open | $0.237 | $0.150 | $0.500 | DOWN1 |
+| 12 | MiniMax M3.1 Flash | MiniMax | open | $0.262 | $0.150 | $0.600 | DOWN1 |
+| 13 | Solar Pro 4 | Upstage | closed | $0.262 | $0.150 | $0.600 | DOWN1 |
+| 14 | DeepSeek V3.2 | DeepSeek | open | $0.315 | $0.280 | $0.420 | UP3 |
+| 15 | Cydonia 24B V4.1 (无审查 / 创作破限) | TheDrummer | open | $0.350 | $0.300 | $0.500 | DOWN2 |
+| 16 | Qwen2.5 72B | Alibaba | open | $0.370 | $0.360 | $0.400 | DOWN1 |
+| 17 | Dolphin Mistral 24B (Venice Uncensored / 破限版) | Venice | open | $0.375 | $0.200 | $0.900 | DOWN1 |
 | 18 | GLM-5.3 | Z.AI | open | $0.402 | $0.070 | $1.40 | - |
 | 19 | Ling 3.1 Flash 1019 | InclusionAI | open | $0.450 | $0.300 | $0.900 | - |
 | 20 | GPT-5.6 Luna | OpenAI | closed | $0.450 | $0.200 | $1.20 | - |
@@ -33,12 +33,12 @@
 | 25 | Qwen3.7 Plus | Alibaba | closed | $0.560 | $0.320 | $1.28 | - |
 | 26 | GLM-5.3 FlashX | Z.AI | closed | $0.590 | $0.370 | $1.25 | - |
 | 27 | Inkling Small | Thinking Machines | open | $0.637 | $0.450 | $1.20 | - |
-| 28 | Qwen2.5 Coder 32B | Alibaba | open | $0.745 | $0.660 | $1.00 | UP1 |
-| 29 | GLM-4.6 | Z.AI | open | $0.875 | $0.500 | $2.00 | UP1 |
-| 30 | Nemotron 3 Ultra | NVIDIA | open | $0.912 | $0.500 | $2.15 | UP1 |
-| 31 | Kimi K2.5 | Moonshot AI | open | $1.00 | $0.500 | $2.50 | UP1 |
-| 32 | Seed 2.1 Turbo | ByteDance | closed | $1.00 | $0.500 | $2.50 | UP1 |
-| 33 | DeepSeek V4 Pro | DeepSeek | open | $1.04 | $0.890 | $1.51 | DOWN5 |
+| 28 | Qwen2.5 Coder 32B | Alibaba | open | $0.745 | $0.660 | $1.00 | - |
+| 29 | GLM-4.6 | Z.AI | open | $0.875 | $0.500 | $2.00 | - |
+| 30 | Nemotron 3 Ultra | NVIDIA | open | $0.912 | $0.500 | $2.15 | - |
+| 31 | Kimi K2.5 | Moonshot AI | open | $1.00 | $0.500 | $2.50 | - |
+| 32 | Seed 2.1 Turbo | ByteDance | closed | $1.00 | $0.500 | $2.50 | - |
+| 33 | DeepSeek V4 Pro | DeepSeek | open | $1.04 | $0.890 | $1.51 | - |
 | 34 | Mistral Large 4 | Mistral | open | $1.05 | $0.700 | $2.10 | - |
 | 35 | Gemini 3 Flash | Google | closed | $1.12 | $0.500 | $3.00 | - |
 | 36 | Hy4 | Tencent | closed | $1.25 | $0.834 | $2.50 | - |

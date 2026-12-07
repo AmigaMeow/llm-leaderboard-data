@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T06:20:03+00:00",
- "date": "2026-12-06",
+ "generated_at": "2026-12-07T06:20:05+00:00",
+ "date": "2026-12-07",
  "schema_version": 2,
  "sources": {
   "lmarena": {
@@ -494,8 +494,8 @@
    "arena_ci_high": 1489.4,
    "arena_votes": 43730,
    "arena_rank": 25,
-   "price_in": 5,
-   "price_out": 30,
+   "price_in": 5.5,
+   "price_out": 33,
    "context_length": 1050000,
    "listed_at_iso": "2026-07-09",
    "agent_score": 4.41,
@@ -1044,8 +1044,8 @@
    "arena_ci_high": 1480.1,
    "arena_votes": 57426,
    "arena_rank": 37,
-   "price_in": 0.225,
-   "price_out": 0.75,
+   "price_in": 0.0356,
+   "price_out": 0.0815,
    "context_length": 1048576,
    "listed_at_iso": "2026-08-26",
    "agent_score": -5.25,
@@ -1852,8 +1852,8 @@
    "arena_ci_high": 1428.2,
    "arena_votes": 47709,
    "arena_rank": 131,
-   "price_in": 0.259,
-   "price_out": 0.8,
+   "price_in": 0.28,
+   "price_out": 0.42,
    "context_length": 163840,
    "listed_at_iso": "2025-12-01"
   },
