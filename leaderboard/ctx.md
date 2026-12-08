@@ -2,7 +2,7 @@
 
 > Sorted by maximum context window.
 
-> Snapshot: 2026-12-07 | 50 models
+> Snapshot: 2026-12-08 | 50 models
 
 | # | Model | Org | Weights | Context | Arena | Blended | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -40,7 +40,7 @@
 | 32 | MiMo V2.6 Flash | Xiaomi | open | 1.0M | 1,448.3 | $0.175 | - |
 | 33 | DeepSeek V4 Pro | DeepSeek | open | 1.0M | 1,463.6 | $1.04 | - |
 | 34 | Gemini 3.7 Flash | Google | closed | 1.0M | 1,489.7 | $1.50 | - |
-| 35 | GLM-5.3 Flash | Z.AI | open | 1.0M | 1,475.8 | $0.047 | - |
+| 35 | GLM-5.3 Flash | Z.AI | open | 1.0M | 1,475.8 | $0.050 | - |
 | 36 | MiniMax M3.1 Flash | MiniMax | open | 1.0M | - | $0.262 | - |
 | 37 | Gemini 3.1 Pro Preview | Google | closed | 1.0M | 1,486.7 | $4.50 | - |
 | 38 | Mistral Large 4 | Mistral | open | 1.0M | 1,423.5 | $1.05 | - |

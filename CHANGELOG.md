@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-08
+
+- 收录模型 **108** 个（开源权重 42）
+- 数据源：lmarena ok／openrouter ok／arena_agents ok
+- 新进榜：Ling 3.2 Flash
+- Arena 榜首：**Gemini 4 Carbon**（1,526.5，4,255 票）
+
 ## 2026-12-07
 
 - 收录模型 **108** 个（开源权重 41）
