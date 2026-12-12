@@ -22,18 +22,18 @@
 
 | 指标 | 值 |
 |---|---:|
-| 收录模型 | **108** |
-| 有智能体（Agents）评分 | 64 |
-| 有 Arena 文本评分 | 87 |
-| 有定价数据 | 95 |
-| 开源权重 | 41 |
-| 覆盖厂商 | 23 |
+| 收录模型 | **113** |
+| 有智能体（Agents）评分 | 67 |
+| 有 Arena 文本评分 | 88 |
+| 有定价数据 | 98 |
+| 开源权重 | 43 |
+| 覆盖厂商 | 25 |
 | 数据源 | lmarena ok · openrouter ok · arena_agents ok |
 | 最近抓取 | 2026-12-12 |
 | 智能体榜发布日 | 2026-12-10 |
 | Arena 文本榜发布日 | 2026-11-22 |
 
-厂商分布：OpenAI (16)、Anthropic (13)、Google (12)、Alibaba (12)、Meta (8)、Z.AI (8)
+厂商分布：OpenAI (17)、Anthropic (13)、Alibaba (13)、Google (12)、Meta (8)、Z.AI (8)
 
 ---
 
@@ -100,8 +100,7 @@
 
 | Budget | Strongest model | Org | Weights | Arena | Gap to #1 | Price |
 |:---|:---|:---|:---|---:|---:|---:|
-| $0.00–0.10 | DeepSeek V4.1 Flash | DeepSeek | open | 1,474.4 | 52.1 | $0.087 |
-| $0.10–0.25 | GLM-5.3 Flash | Z.AI | open | 1,475.8 | 50.7 | $0.164 |
+| $0.10–0.25 | GLM-5.3 Flash | Z.AI | open | 1,475.8 | 50.7 | $0.115 |
 | $0.25–0.50 | GLM-5.3 | Z.AI | open | 1,481.1 | 45.4 | $0.402 |
 | $0.50–1.00 | MiMo V2.6 Pro | Xiaomi | open | 1,481.3 | 45.2 | $0.544 |
 | $1.00–3.00 | Gemini 3.8 Flash | Google | closed | 1,498.0 | 28.5 | $1.65 |
@@ -121,7 +120,7 @@
 | 5 | GPT-6.2 Astra | OpenAI | 1.1M | 1,466.7 | $16.00 |
 | 6 | GPT-6 Sol | OpenAI | 1.1M | 1,457.9 | $4.00 |
 | 7 | GPT-6.2 Sol | OpenAI | 1.1M | 1,463.7 | $4.00 |
-| 8 | GPT-5.6 Sol | OpenAI | 1.1M | 1,485.2 | $12.38 |
+| 8 | GPT-5.6 Sol | OpenAI | 1.1M | 1,485.2 | $11.25 |
 | 9 | GPT-6 Luna | OpenAI | 1.1M | 1,443.0 | $0.200 |
 | 10 | GPT-5.6 Terra | OpenAI | 1.1M | 1,468.1 | $4.50 |
 

@@ -6,8 +6,9 @@
 
 ## 2026-12-12
 
-- 收录模型 **108** 个（开源权重 41）
+- 收录模型 **113** 个（开源权重 43）
 - 数据源：lmarena ok／openrouter ok／arena_agents ok
+- 新进榜：Qwen4 35B A3B、Inkling 2 Mini、Nex N3-Flash-Preview、GPT-6.3 Astra、Beam 2.0
 - Arena 榜首：**Gemini 4 Carbon**（1,526.5，4,255 票）
 
 ## 2026-12-11

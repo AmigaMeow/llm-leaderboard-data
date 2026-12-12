@@ -2,7 +2,7 @@
 
 > Open-weight models only, by Arena score.
 
-> Snapshot: 2026-12-12 | 32 models
+> Snapshot: 2026-12-12 | 33 models
 
 | # | Model | Org | License | Arena | Votes | Context | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -18,7 +18,7 @@
 | 10 | DeepSeek V4 Pro | DeepSeek | MIT | 1,463.6 | 9,529 | 1.0M | - |
 | 11 | Kimi K2.6 | Moonshot AI | Modified MIT | 1,461.0 | 39,419 | 262K | - |
 | 12 | GLM-5 | Z.AI | MIT | 1,457.2 | 28,916 | 204K | - |
-| 13 | Hy3 | Tencent | Apache 2.0 | 1,455.5 | 16,292 | 262K | - |
+| 13 | Hy3 | Tencent | Apache 2.0 | 1,455.5 | 16,292 | - | - |
 | 14 | Kimi K2.5 | Moonshot AI | Modified MIT | 1,449.6 | 73,597 | 262K | - |
 | 15 | MiMo V2.6 Flash | Xiaomi | MIT | 1,448.3 | 30,312 | 1.0M | - |
 | 16 | Inkling | Thinking Machines | Apache 2.0 | 1,443.4 | 55,011 | 1.0M | - |
@@ -36,5 +36,6 @@
 | 28 | Inkling 2 Small | Thinking Machines | Apache 2.0 | 1,412.2 | 2,682 | 1.0M | - |
 | 29 | Inkling Small | Thinking Machines | Apache 2.0 | 1,405.2 | 37,427 | 524K | - |
 | 30 | Qwen3 Coder 480B | Alibaba | Apache 2.0 | 1,387.4 | 25,143 | 262K | - |
-| 31 | Qwen2.5 72B | Alibaba | Qwen | 1,302.8 | 39,406 | 32K | - |
-| 32 | Qwen2.5 Coder 32B | Alibaba | Apache 2.0 | 1,270.6 | 5,432 | 32K | - |
+| 31 | Inkling 2 Mini | Thinking Machines | Apache 2.0 | 1,366.9 | 1,793 | 1.0M | NEW |
+| 32 | Qwen2.5 72B | Alibaba | Qwen | 1,302.8 | 39,406 | 32K | DOWN1 |
+| 33 | Qwen2.5 Coder 32B | Alibaba | Apache 2.0 | 1,270.6 | 5,432 | 32K | DOWN1 |
