@@ -2,7 +2,7 @@
 
 > Open-weight models only, by Arena score.
 
-> Snapshot: 2026-12-12 | 33 models
+> Snapshot: 2026-12-13 | 33 models
 
 | # | Model | Org | License | Arena | Votes | Context | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -36,6 +36,6 @@
 | 28 | Inkling 2 Small | Thinking Machines | Apache 2.0 | 1,412.2 | 2,682 | 1.0M | - |
 | 29 | Inkling Small | Thinking Machines | Apache 2.0 | 1,405.2 | 37,427 | 524K | - |
 | 30 | Qwen3 Coder 480B | Alibaba | Apache 2.0 | 1,387.4 | 25,143 | 262K | - |
-| 31 | Inkling 2 Mini | Thinking Machines | Apache 2.0 | 1,366.9 | 1,793 | 1.0M | NEW |
-| 32 | Qwen2.5 72B | Alibaba | Qwen | 1,302.8 | 39,406 | 32K | DOWN1 |
-| 33 | Qwen2.5 Coder 32B | Alibaba | Apache 2.0 | 1,270.6 | 5,432 | 32K | DOWN1 |
+| 31 | Inkling 2 Mini | Thinking Machines | Apache 2.0 | 1,366.9 | 1,793 | 1.0M | - |
+| 32 | Qwen2.5 72B | Alibaba | Qwen | 1,302.8 | 39,406 | 32K | - |
+| 33 | Qwen2.5 Coder 32B | Alibaba | Apache 2.0 | 1,270.6 | 5,432 | 32K | - |

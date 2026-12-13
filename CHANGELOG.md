@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-13
+
+- 收录模型 **113** 个（开源权重 43）
+- 数据源：lmarena ok／openrouter ok／arena_agents ok
+- 新进榜：Nex N3-Flash-Preview
+- Arena 榜首：**Gemini 4 Carbon**（1,526.5，4,255 票）
+
 ## 2026-12-12
 
 - 收录模型 **113** 个（开源权重 43）
