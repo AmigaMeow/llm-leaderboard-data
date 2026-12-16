@@ -8,7 +8,8 @@
 
 - 收录模型 **113** 个（开源权重 42）
 - 数据源：lmarena ok／openrouter ok／arena_agents ok
-- Arena 榜首：**Gemini 4 Carbon**（1,526.5，4,255 票）
+- 新进榜：Muse Ember 1.1
+- Arena 榜首：**GPT-6.3 Astra**（1,549.2，2,096 票）
 
 ## 2026-12-15
 
