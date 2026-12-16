@@ -2,7 +2,7 @@
 
 > Sorted by maximum context window.
 
-> Snapshot: 2026-12-15 | 50 models
+> Snapshot: 2026-12-16 | 50 models
 
 | # | Model | Org | Weights | Context | Arena | Blended | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -31,9 +31,9 @@
 | 23 | Muse Wonder | Meta | closed | 1.0M | 1,511.9 | $8.00 | - |
 | 24 | Muse Spark 1.3 | Meta | closed | 1.0M | 1,497.8 | $2.00 | - |
 | 25 | GLM-5.4 | Z.AI | open | 1.0M | - | $2.15 | - |
-| 26 | Kimi K3 | Moonshot AI | open | 1.0M | 1,487.9 | $3.00 | - |
+| 26 | Kimi K3 | Moonshot AI | open | 1.0M | 1,487.9 | $4.12 | - |
 | 27 | MiMo V2.6 Pro | Xiaomi | open | 1.0M | 1,481.3 | $0.544 | - |
-| 28 | Inkling 2 Small | Thinking Machines | open | 1.0M | 1,412.2 | $0.475 | - |
+| 28 | Inkling 2 Small | Thinking Machines | open | 1.0M | 1,412.2 | $0.237 | - |
 | 29 | GLM-5.3 | Z.AI | open | 1.0M | 1,481.1 | $0.402 | - |
 | 30 | DeepSeek V4.1 Flash | DeepSeek | open | 1.0M | 1,474.4 | $0.158 | - |
 | 31 | Muse Ember | Meta | closed | 1.0M | - | $0.200 | - |
@@ -41,9 +41,9 @@
 | 33 | Qwen4 35B A3B | Alibaba | open | 1.0M | - | $0.054 | - |
 | 34 | MiMo V2.6 Flash | Xiaomi | open | 1.0M | 1,448.3 | $0.175 | - |
 | 35 | Gemini 3.7 Flash | Google | closed | 1.0M | 1,489.7 | $1.50 | - |
-| 36 | DeepSeek V4 Pro | DeepSeek | open | 1.0M | 1,463.6 | $0.950 | - |
+| 36 | DeepSeek V4 Pro | DeepSeek | open | 1.0M | 1,463.6 | $0.842 | - |
 | 37 | Amazon Ergo | Amazon | open | 1.0M | - | $1.50 | - |
-| 38 | GLM-5.3 Flash | Z.AI | open | 1.0M | 1,475.8 | $0.077 | - |
+| 38 | GLM-5.3 Flash | Z.AI | open | 1.0M | 1,475.8 | $0.115 | - |
 | 39 | MiniMax M3.1 Flash | MiniMax | open | 1.0M | - | $0.131 | - |
 | 40 | Gemini 3.1 Pro Preview | Google | closed | 1.0M | 1,486.7 | $4.50 | - |
 | 41 | Inkling 2 Mini | Thinking Machines | open | 1.0M | 1,366.9 | $0.131 | - |
