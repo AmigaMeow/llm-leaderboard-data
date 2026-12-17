@@ -2,7 +2,7 @@
 
 > 📊 **每日自动更新**的大模型排行榜（LLM Leaderboard）：聚合 arena.ai 智能体任务成功率、LMArena 文本盲测偏好与 OpenRouter 公开定价，帮助按真实能力与预算选型。
 >
-> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-16**
+> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-17**
 >
 > Hugging Face 镜像：[datasets/AmigaMeow/llm-leaderboard](https://huggingface.co/datasets/AmigaMeow/llm-leaderboard) —— 不用克隆，可直接 `load_dataset()` 读取
 >
@@ -23,13 +23,13 @@
 | 指标 | 值 |
 |---|---:|
 | 收录模型 | **113** |
-| 有智能体（Agents）评分 | 67 |
+| 有智能体（Agents）评分 | 68 |
 | 有 Arena 文本评分 | 90 |
 | 有定价数据 | 99 |
 | 开源权重 | 42 |
 | 覆盖厂商 | 25 |
 | 数据源 | lmarena ok · openrouter ok · arena_agents ok |
-| 最近抓取 | 2026-12-16 |
+| 最近抓取 | 2026-12-17 |
 | 智能体榜发布日 | 2026-12-15 |
 | Arena 文本榜发布日 | 2026-12-15 |
 
