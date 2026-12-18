@@ -2,11 +2,11 @@
 
 > 📊 **每日自动更新**的大模型排行榜（LLM Leaderboard）：聚合 arena.ai 智能体任务成功率、LMArena 文本盲测偏好与 OpenRouter 公开定价，帮助按真实能力与预算选型。
 >
-> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-17**
+> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-18**
 >
 > Hugging Face 镜像：[datasets/AmigaMeow/llm-leaderboard](https://huggingface.co/datasets/AmigaMeow/llm-leaderboard) —— 不用克隆，可直接 `load_dataset()` 读取
 >
-> ℹ️ 上游基准日期：**智能体榜（arena.ai Agents）** 快照日期 **2026-12-15**；**LMArena 文本榜** 快照日期 **2026-12-15**；OpenRouter 定价、上下文长度与收录名单为每日同步。
+> ℹ️ 上游基准日期：**智能体榜（arena.ai Agents）** 快照日期 **2026-12-17**；**LMArena 文本榜** 快照日期 **2026-12-15**；OpenRouter 定价、上下文长度与收录名单为每日同步。
 
 [![Daily Update](https://github.com/AmigaMeow/llm-leaderboard-data/actions/workflows/update.yml/badge.svg)](https://github.com/AmigaMeow/llm-leaderboard-data/actions/workflows/update.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -22,15 +22,15 @@
 
 | 指标 | 值 |
 |---|---:|
-| 收录模型 | **113** |
-| 有智能体（Agents）评分 | 68 |
+| 收录模型 | **116** |
+| 有智能体（Agents）评分 | 63 |
 | 有 Arena 文本评分 | 90 |
 | 有定价数据 | 99 |
 | 开源权重 | 42 |
 | 覆盖厂商 | 25 |
 | 数据源 | lmarena ok · openrouter ok · arena_agents ok |
-| 最近抓取 | 2026-12-17 |
-| 智能体榜发布日 | 2026-12-15 |
+| 最近抓取 | 2026-12-18 |
+| 智能体榜发布日 | 2026-12-17 |
 | Arena 文本榜发布日 | 2026-12-15 |
 
 厂商分布：OpenAI (17)、Anthropic (13)、Alibaba (13)、Google (12)、Meta (8)、Z.AI (8)
@@ -64,16 +64,16 @@
 
 | # | Model | Org | Variant | Success Rate | 95% CI | Sessions |
 |---:|:---|:---|:---|---:|:---:|---:|
-| 🥇 | Claude Fable 5.2 | Anthropic | max | **33.28%** | 29.9–36.6% | 12,839 |
-| 🥈 | Claude Opus 5.5 | Anthropic | max | **26.16%** | 23.4–28.9% | 10,563 |
-| 🥉 | GPT-6.3 Astra | OpenAI | max | **24.00%** | 19.4–28.6% | 6,932 |
-| 4 | Gemini 4 Neon | Google | xhigh | **23.10%** | 20.9–25.3% | 13,139 |
-| 5 | Gemini 4 Carbon | Google | high | **20.98%** | 20.1–21.9% | 60,310 |
-| 6 | Claude Sonnet 5.5 | Anthropic | max | **17.76%** | 13.7–21.8% | 6,508 |
-| 7 | Claude Fable 5.1 | Anthropic | max | **16.73%** | 13.6–19.9% | 11,847 |
-| 8 | Gemini 4 Hydrogen | Google | xhigh | **16.68%** | 15.1–18.3% | 15,897 |
-| 9 | GPT-6 Astra | OpenAI | max | **16.06%** | 13.2–18.9% | 12,171 |
-| 10 | GPT-6.1 Terra | OpenAI | max | **13.65%** | 12.4–14.9% | 30,994 |
+| 🥇 | Claude Fable 5.2 | Anthropic | max | **34.52%** | 32.2–36.8% | 15,297 |
+| 🥈 | GPT-6.3 Astra | OpenAI | max | **29.08%** | 26.5–31.6% | 9,176 |
+| 🥉 | Claude Opus 5.5 | Anthropic | max | **27.43%** | 24.8–30.1% | 10,076 |
+| 4 | Gemini 4 Neon | Google | xhigh | **24.02%** | 22.4–25.6% | 15,634 |
+| 5 | Gemini 4 Carbon | Google | high | **21.10%** | 20.3–21.9% | 61,906 |
+| 6 | Claude Sonnet 5.5 | Anthropic | max | **17.70%** | 14.0–21.4% | 6,019 |
+| 7 | Claude Fable 5.1 | Anthropic | max | **16.28%** | 13.4–19.2% | 11,772 |
+| 8 | Gemini 4 Hydrogen | Google | xhigh | **16.18%** | 14.7–17.7% | 17,827 |
+| 9 | GPT-6 Astra | OpenAI | max | **15.59%** | 12.8–18.4% | 12,163 |
+| 10 | GPT-6.2 Astra | OpenAI | max | **14.16%** | 12.4–15.9% | 13,031 |
 
 [→ 完整智能体榜](leaderboard/agents.md)
 
@@ -100,6 +100,7 @@
 
 | Budget | Strongest model | Org | Weights | Arena | Gap to #1 | Price |
 |:---|:---|:---|:---|---:|---:|---:|
+| $0.00–0.10 | GLM-5.3 Flash | Z.AI | open | 1,474.4 | 74.8 | $0.077 |
 | $0.10–0.25 | Muse Ember | Meta | closed | 1,477.6 | 71.6 | $0.200 |
 | $0.25–0.50 | GLM-5.3 | Z.AI | open | 1,481.5 | 67.7 | $0.402 |
 | $0.50–1.00 | MiMo V2.6 Pro | Xiaomi | open | 1,480.3 | 68.9 | $0.544 |
@@ -116,11 +117,11 @@
 | 🥇 | Grok 4.20 | xAI | 2.0M | - | $1.56 |
 | 🥈 | GPT-6.3 Astra | OpenAI | 1.1M | 1,549.2 | $16.00 |
 | 🥉 | GPT-6 Astra | OpenAI | 1.1M | 1,477.7 | $20.00 |
-| 4 | GPT-6.1 Terra | OpenAI | 1.1M | 1,473.4 | $2.00 |
-| 5 | GPT-6.1 Sol | OpenAI | 1.1M | 1,482.1 | $4.00 |
-| 6 | GPT-6.2 Astra | OpenAI | 1.1M | 1,461.2 | $16.00 |
-| 7 | GPT-6 Sol | OpenAI | 1.1M | 1,459.2 | $4.00 |
-| 8 | GPT-6.2 Sol | OpenAI | 1.1M | 1,466.3 | $4.00 |
+| 4 | GPT-6.2 Astra | OpenAI | 1.1M | 1,461.2 | $16.00 |
+| 5 | GPT-6.1 Terra | OpenAI | 1.1M | 1,473.4 | $2.00 |
+| 6 | GPT-6.1 Sol | OpenAI | 1.1M | 1,482.1 | $4.00 |
+| 7 | GPT-6.2 Sol | OpenAI | 1.1M | 1,466.3 | $4.00 |
+| 8 | GPT-6 Sol | OpenAI | 1.1M | 1,459.2 | $4.00 |
 | 9 | GPT-5.6 Sol | OpenAI | 1.1M | 1,485.3 | $11.25 |
 | 10 | GPT-6 Luna | OpenAI | 1.1M | 1,441.1 | $0.200 |
 
