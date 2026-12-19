@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-19
+
+- 收录模型 **108** 个（开源权重 40）
+- 数据源：lmarena ok／openrouter ok／arena_agents ok
+- 新进榜：Gemini Helium、Muse Glimmer 1.5
+- Arena 榜首：**GPT-6.3 Astra**（1,549.6，4,143 票）
+
 ## 2026-12-18
 
 - 收录模型 **116** 个（开源权重 42）
