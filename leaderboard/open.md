@@ -2,7 +2,7 @@
 
 > Open-weight models only, by Arena score.
 
-> Snapshot: 2026-12-19 | 31 models
+> Snapshot: 2026-12-20 | 31 models
 
 | # | Model | Org | License | Arena | Votes | Context | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -29,11 +29,11 @@
 | 21 | Nemotron 3 Ultra | NVIDIA | OpenMDW-1.1 | 1,427.1 | 11,324 | 262K | - |
 | 22 | Mistral Medium 3.5 | Mistral | Modified MIT | 1,426.3 | 11,586 | 262K | - |
 | 23 | DeepSeek V3.2 | DeepSeek | MIT | 1,424.9 | 47,617 | 163K | - |
-| 24 | GLM-4.6 | Z.AI | MIT | 1,424.3 | 35,551 | 202K | UP1 |
-| 25 | Mistral Large 4 | Mistral | Modified MIT | 1,422.6 | 18,556 | 1.0M | DOWN1 |
+| 24 | GLM-4.6 | Z.AI | MIT | 1,424.3 | 35,551 | 202K | - |
+| 25 | Mistral Large 4 | Mistral | Modified MIT | 1,422.6 | 18,556 | 1.0M | - |
 | 26 | Nemotron 3.5 Super VL | NVIDIA | OpenMDW-1.1 | 1,415.0 | 3,998 | 1.0M | - |
-| 27 | Inkling Small | Thinking Machines | Apache 2.0 | 1,405.2 | 37,185 | 524K | UP1 |
-| 28 | Qwen3 Coder 480B | Alibaba | Apache 2.0 | 1,387.4 | 25,128 | 262K | UP1 |
-| 29 | Inkling 2 Mini | Thinking Machines | Apache 2.0 | 1,368.8 | 10,023 | 1.0M | UP1 |
-| 30 | Qwen2.5 72B | Alibaba | Qwen | 1,302.9 | 39,406 | 32K | UP1 |
-| 31 | Qwen2.5 Coder 32B | Alibaba | Apache 2.0 | 1,270.7 | 5,432 | 32K | UP1 |
+| 27 | Inkling Small | Thinking Machines | Apache 2.0 | 1,405.2 | 37,185 | 524K | - |
+| 28 | Qwen3 Coder 480B | Alibaba | Apache 2.0 | 1,387.4 | 25,128 | 262K | - |
+| 29 | Inkling 2 Mini | Thinking Machines | Apache 2.0 | 1,368.8 | 10,023 | 1.0M | - |
+| 30 | Qwen2.5 72B | Alibaba | Qwen | 1,302.9 | 39,406 | 32K | - |
+| 31 | Qwen2.5 Coder 32B | Alibaba | Apache 2.0 | 1,270.7 | 5,432 | 32K | - |
