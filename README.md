@@ -2,7 +2,7 @@
 
 > 📊 **每日自动更新**的大模型排行榜（LLM Leaderboard）：聚合 arena.ai 智能体任务成功率、LMArena 文本盲测偏好与 OpenRouter 公开定价，帮助按真实能力与预算选型。
 >
-> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-20**
+> 数据源：[17nas.com](https://17nas.com/llm-leaderboard.php) ｜ 本仓库抓取于 **2026-12-21**
 >
 > Hugging Face 镜像：[datasets/AmigaMeow/llm-leaderboard](https://huggingface.co/datasets/AmigaMeow/llm-leaderboard) —— 不用克隆，可直接 `load_dataset()` 读取
 >
@@ -29,7 +29,7 @@
 | 开源权重 | 40 |
 | 覆盖厂商 | 22 |
 | 数据源 | lmarena ok · openrouter ok · arena_agents ok |
-| 最近抓取 | 2026-12-20 |
+| 最近抓取 | 2026-12-21 |
 | 智能体榜发布日 | 2026-12-18 |
 | Arena 文本榜发布日 | 2026-12-18 |
 
@@ -102,7 +102,7 @@
 |:---|:---|:---|:---|---:|---:|---:|
 | $0.00–0.10 | GLM-5.3 Flash | Z.AI | open | 1,473.8 | 75.8 | $0.077 |
 | $0.10–0.25 | MiMo V2.6 Flash | Xiaomi | open | 1,449.5 | 100.1 | $0.175 |
-| $0.25–0.50 | GLM-5.3 | Z.AI | open | 1,482.3 | 67.3 | $0.402 |
+| $0.25–0.50 | GLM-5.3 | Z.AI | open | 1,482.3 | 67.3 | $0.447 |
 | $0.50–1.00 | MiMo V2.6 Pro | Xiaomi | open | 1,480.0 | 69.6 | $0.544 |
 | $1.00–3.00 | Muse Spark 1.3 | Meta | closed | 1,497.4 | 52.2 | $2.00 |
 | $3.00–10.00 | Gemini 4 Carbon | Google | closed | 1,527.0 | 22.6 | $8.00 |
