@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-22
+
+- 收录模型 **112** 个（开源权重 42）
+- 数据源：lmarena ok／openrouter ok／arena_agents ok
+- 新进榜：Kimi K3.2 Flash、Claude Opus 5.6、Claude Sonnet 5.6、SubQ Savant 1.5
+- Arena 榜首：**GPT-6.3 Astra**（1,551.5，5,008 票）
+
 ## 2026-12-21
 
 - 收录模型 **108** 个（开源权重 40）
