@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-26
+
+- 收录模型 **114** 个（开源权重 43）
+- 数据源：lmarena ok／openrouter ok／arena_agents ok
+- 新进榜：Kimi K3.2 Flash、Ling 3.3 Flash
+- Arena 榜首：**GPT-6.3 Astra**（1,551.6，5,330 票）
+
 ## 2026-12-25
 
 - 收录模型 **113** 个（开源权重 43）

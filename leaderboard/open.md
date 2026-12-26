@@ -2,7 +2,7 @@
 
 > Open-weight models only, by Arena score.
 
-> Snapshot: 2026-12-25 | 33 models
+> Snapshot: 2026-12-26 | 33 models
 
 | # | Model | Org | License | Arena | Votes | Context | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -20,8 +20,8 @@
 | 12 | Hy3 | Tencent | Apache 2.0 | 1,456.4 | 18,784 | - | - |
 | 13 | MiMo V2.6 Flash | Xiaomi | MIT | 1,450.1 | 54,011 | 1.0M | - |
 | 14 | Kimi K2.5 | Moonshot AI | Modified MIT | 1,449.2 | 73,359 | 262K | - |
-| 15 | Mistral 5 Flash | Mistral | Mistral Ecosystem Open-Weight 5 | 1,443.2 | 4,893 | - | UP1 |
-| 16 | Inkling | Thinking Machines | Apache 2.0 | 1,442.4 | 62,048 | 1.0M | DOWN1 |
+| 15 | Mistral 5 Flash | Mistral | Mistral Ecosystem Open-Weight 5 | 1,443.2 | 4,893 | - | - |
+| 16 | Inkling | Thinking Machines | Apache 2.0 | 1,442.4 | 62,048 | 1.0M | - |
 | 17 | Qwen3.5 397B | Alibaba | Apache 2.0 | 1,441.3 | 96,669 | 262K | - |
 | 18 | DeepSeek V4 Flash | DeepSeek | MIT | 1,435.7 | 50,933 | 1.0M | - |
 | 19 | Qwen3.8 27B | Alibaba | Apache 2.0 | 1,435.0 | 40,955 | 1.0M | - |

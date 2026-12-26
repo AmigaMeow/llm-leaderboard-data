@@ -2,7 +2,7 @@
 
 > arena.ai Agents task success rate (%) with 95% CI, CC BY 4.0.
 
-> Snapshot: 2026-12-25 | 50 models
+> Snapshot: 2026-12-26 | 50 models
 
 | # | Model | Org | Variant | Success Rate | 95% CI | Sessions | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -21,7 +21,7 @@
 | 13 | GPT-6.1 Terra | OpenAI | max | 13.58% | 12.5% ~ 14.7% | 33,888 | - |
 | 14 | Gemini 4 Argon | google | high | 12.70% | 11.6% ~ 13.8% | 40,943 | - |
 | 15 | GPT-6.2 Sol | OpenAI | max | 12.23% | 10.3% ~ 14.1% | 11,917 | - |
-| 16 | Kimi K3.2 Flash | Moonshot AI | max | 12.10% | 9.4% ~ 14.8% | 6,280 | - |
+| 16 | Kimi K3.2 Flash | Moonshot AI | max | 12.10% | 9.4% ~ 14.8% | 6,280 | NEW |
 | 17 | MiniMax-M4 | MiniMax | - | 11.40% | 9.7% ~ 13.1% | 21,263 | - |
 | 18 | Claude Opus 5 | Anthropic | max | 8.84% | 6.6% ~ 11.1% | 17,993 | - |
 | 19 | Claude Fable 5 | Anthropic | high | 8.50% | 6.6% ~ 10.4% | 30,316 | - |

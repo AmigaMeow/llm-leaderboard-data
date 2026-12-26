@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T12:20:05+00:00",
- "date": "2026-12-25",
+ "generated_at": "2026-12-26T12:20:05+00:00",
+ "date": "2026-12-26",
  "schema_version": 2,
  "sources": {
   "lmarena": {
@@ -19,7 +19,7 @@
    "metric": "task success rate (%)"
   }
  },
- "count": 113,
+ "count": 114,
  "models": [
   {
    "id": "anthropic/claude-fable-5.2",
@@ -352,7 +352,7 @@
    "agent_variant": "max"
   },
   {
-   "id": "kimi/kimi-k3-2-flash",
+   "id": "moonshotai/kimi-k3.2-flash",
    "display_name": "Kimi K3.2 Flash",
    "org": "Moonshot AI",
    "license": "Proprietary",
@@ -362,10 +362,10 @@
    "arena_ci_high": 1474.6,
    "arena_votes": 2414,
    "arena_rank": 70,
-   "price_in": null,
-   "price_out": null,
-   "context_length": null,
-   "listed_at_iso": null,
+   "price_in": 0.3,
+   "price_out": 1.2,
+   "context_length": 1048576,
+   "listed_at_iso": "2026-12-25",
    "agent_score": 12.1,
    "agent_ci_low": 9.36,
    "agent_ci_high": 14.85,
@@ -494,8 +494,8 @@
    "arena_ci_high": null,
    "arena_votes": null,
    "arena_rank": null,
-   "price_in": 0.13,
-   "price_out": 0.59,
+   "price_in": 0.05,
+   "price_out": 0.24,
    "context_length": 1048576,
    "listed_at_iso": "2026-09-10",
    "agent_score": 5.41,
@@ -1862,8 +1862,8 @@
    "arena_ci_high": 1444.4,
    "arena_votes": 96669,
    "arena_rank": 110,
-   "price_in": 0.45,
-   "price_out": 3,
+   "price_in": 0.5,
+   "price_out": 3.6,
    "context_length": 262144,
    "listed_at_iso": "2026-02-16"
   },
@@ -2047,6 +2047,22 @@
    "id": "deepseek/deepseek-v4-1-flash-1214-high",
    "display_name": "DeepSeek V4.1 Flash 1214",
    "org": "DeepSeek",
+   "license": null,
+   "open_weights": null,
+   "arena_score": null,
+   "arena_ci_low": null,
+   "arena_ci_high": null,
+   "arena_votes": null,
+   "arena_rank": null,
+   "price_in": null,
+   "price_out": null,
+   "context_length": null,
+   "listed_at_iso": null
+  },
+  {
+   "id": "inclusionai/ling-3-3-flash",
+   "display_name": "Ling 3.3 Flash",
+   "org": "InclusionAI",
    "license": null,
    "open_weights": null,
    "arena_score": null,
