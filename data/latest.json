@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T12:20:05+00:00",
- "date": "2026-12-26",
+ "generated_at": "2026-12-27T12:20:05+00:00",
+ "date": "2026-12-27",
  "schema_version": 2,
  "sources": {
   "lmarena": {
@@ -355,7 +355,7 @@
    "id": "moonshotai/kimi-k3.2-flash",
    "display_name": "Kimi K3.2 Flash",
    "org": "Moonshot AI",
-   "license": "Proprietary",
+   "license": null,
    "open_weights": false,
    "arena_score": 1461.4,
    "arena_ci_low": 1448.2,
@@ -1132,8 +1132,8 @@
    "arena_ci_high": 1439.3,
    "arena_votes": 40955,
    "arena_rank": 121,
-   "price_in": 0.06,
-   "price_out": 1.96,
+   "price_in": 0.04,
+   "price_out": 2.3,
    "context_length": 1024000,
    "listed_at_iso": "2026-08-14",
    "agent_score": -6.25,
@@ -1718,8 +1718,8 @@
    "arena_ci_high": 1468.8,
    "arena_votes": 66314,
    "arena_rank": 64,
-   "price_in": 0.966,
-   "price_out": 3.036,
+   "price_in": 1.95,
+   "price_out": 6.2,
    "context_length": 204800,
    "listed_at_iso": "2026-04-07"
   },
@@ -2102,7 +2102,7 @@
    "arena_ci_high": null,
    "arena_votes": null,
    "arena_rank": null,
-   "price_in": 0.3,
+   "price_in": 0.29,
    "price_out": 1.2,
    "context_length": 1048576,
    "listed_at_iso": "2026-12-18"
