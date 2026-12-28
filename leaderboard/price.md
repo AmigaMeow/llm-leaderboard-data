@@ -2,7 +2,7 @@
 
 > Sorted by blended price ascending.
 
-> Snapshot: 2026-12-27 | 50 models
+> Snapshot: 2026-12-28 | 50 models
 
 | # | Model | Org | Weights | Blended | Input | Output | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -14,27 +14,27 @@
 | 6 | GLM-5.3 Flash | Z.AI | open | $0.119 | $0.075 | $0.250 | - |
 | 7 | Muse Ember 1.1 | Meta | closed | $0.140 | $0.070 | $0.350 | - |
 | 8 | MiMo V2.6 Flash | Xiaomi | open | $0.175 | $0.140 | $0.280 | - |
-| 9 | Dolphin Mistral 24B (Venice Uncensored / 破限版) | Venice | open | $0.188 | $0.100 | $0.450 | - |
-| 10 | Claude Haiku 5.5 | Anthropic | closed | $0.200 | $0.100 | $0.500 | - |
-| 11 | GPT-6 Luna | OpenAI | closed | $0.200 | $0.100 | $0.500 | - |
-| 12 | Qwen3.8 Flash Next | Alibaba | closed | $0.230 | $0.150 | $0.470 | - |
-| 13 | Nemotron 3.5 Super VL | NVIDIA | open | $0.230 | $0.150 | $0.470 | - |
-| 14 | MiniMax M3.1 Flash | MiniMax | open | $0.262 | $0.150 | $0.600 | - |
-| 15 | Solar Pro 4 | Upstage | closed | $0.262 | $0.150 | $0.600 | - |
-| 16 | DeepSeek V3.2 | DeepSeek | open | $0.290 | $0.260 | $0.380 | - |
-| 17 | Cydonia 24B V4.1 (无审查 / 创作破限) | TheDrummer | open | $0.350 | $0.300 | $0.500 | - |
-| 18 | Qwen2.5 72B | Alibaba | open | $0.370 | $0.360 | $0.400 | - |
+| 9 | Claude Haiku 5.5 | Anthropic | closed | $0.200 | $0.100 | $0.500 | UP1 |
+| 10 | GPT-6 Luna | OpenAI | closed | $0.200 | $0.100 | $0.500 | UP1 |
+| 11 | Qwen3.8 Flash Next | Alibaba | closed | $0.230 | $0.150 | $0.470 | UP1 |
+| 12 | Nemotron 3.5 Super VL | NVIDIA | open | $0.230 | $0.150 | $0.470 | UP1 |
+| 13 | MiniMax M3.1 Flash | MiniMax | open | $0.262 | $0.150 | $0.600 | UP1 |
+| 14 | Solar Pro 4 | Upstage | closed | $0.262 | $0.150 | $0.600 | UP1 |
+| 15 | DeepSeek V3.2 | DeepSeek | open | $0.290 | $0.260 | $0.380 | UP1 |
+| 16 | Cydonia 24B V4.1 (无审查 / 创作破限) | TheDrummer | open | $0.350 | $0.300 | $0.500 | UP1 |
+| 17 | Qwen2.5 72B | Alibaba | open | $0.370 | $0.360 | $0.400 | UP1 |
+| 18 | Dolphin Mistral 24B (Venice Uncensored / 破限版) | Venice | open | $0.375 | $0.200 | $0.900 | DOWN9 |
 | 19 | Ling 3.2 Flash | InclusionAI | open | $0.450 | $0.300 | $0.900 | - |
 | 20 | GPT-5.6 Luna | OpenAI | closed | $0.450 | $0.200 | $1.20 | - |
 | 21 | Qwen3 Coder 480B | Alibaba | open | $0.475 | $0.300 | $1.00 | - |
-| 22 | Muse Glimmer 1.5 | Meta | open | $0.517 | $0.290 | $1.20 | UP3 |
-| 23 | Kimi K3.2 Flash | Moonshot AI | closed | $0.525 | $0.300 | $1.20 | DOWN1 |
-| 24 | MiniMax M3 | MiniMax | open | $0.525 | $0.300 | $1.20 | DOWN1 |
-| 25 | Nemotron 3 Ultra | NVIDIA | open | $0.525 | $0.300 | $1.20 | DOWN1 |
-| 26 | MiMo V2.6 Pro | Xiaomi | open | $0.544 | $0.435 | $0.870 | UP1 |
-| 27 | Qwen3.7 Plus | Alibaba | closed | $0.560 | $0.320 | $1.28 | UP1 |
-| 28 | GLM-5.3 FlashX | Z.AI | closed | $0.590 | $0.370 | $1.25 | UP1 |
-| 29 | Qwen3.8 27B | Alibaba | open | $0.605 | $0.040 | $2.30 | DOWN3 |
+| 22 | Kimi K3.2 Flash | Moonshot AI | closed | $0.525 | $0.300 | $1.20 | UP1 |
+| 23 | MiniMax M3 | MiniMax | open | $0.525 | $0.300 | $1.20 | UP1 |
+| 24 | Nemotron 3 Ultra | NVIDIA | open | $0.525 | $0.300 | $1.20 | UP1 |
+| 25 | Muse Glimmer 1.5 | Meta | open | $0.525 | $0.300 | $1.20 | DOWN3 |
+| 26 | Qwen3.8 27B | Alibaba | open | $0.535 | $0.060 | $1.96 | UP3 |
+| 27 | MiMo V2.6 Pro | Xiaomi | open | $0.544 | $0.435 | $0.870 | DOWN1 |
+| 28 | Qwen3.7 Plus | Alibaba | closed | $0.560 | $0.320 | $1.28 | DOWN1 |
+| 29 | GLM-5.3 FlashX | Z.AI | closed | $0.590 | $0.370 | $1.25 | DOWN1 |
 | 30 | Hy4 | Tencent | closed | $0.625 | $0.417 | $1.25 | - |
 | 31 | Qwen2.5 Coder 32B | Alibaba | open | $0.745 | $0.660 | $1.00 | - |
 | 32 | GLM-5.3 | Z.AI | open | $0.838 | $0.450 | $2.00 | - |
@@ -50,9 +50,9 @@
 | 42 | Kimi K2.6 | Moonshot AI | open | $1.34 | $0.650 | $3.41 | - |
 | 43 | Kimi K2.7 Code | Moonshot AI | open | $1.35 | $0.630 | $3.50 | - |
 | 44 | MiniMax-M4 | MiniMax | closed | $1.38 | $0.800 | $3.10 | - |
-| 45 | Amazon Ergo | Amazon | open | $1.50 | $1.00 | $3.00 | UP1 |
-| 46 | Gemini 3.7 Flash | Google | closed | $1.50 | $0.750 | $3.75 | UP1 |
-| 47 | Gemini 3.6 Flash | Google | closed | $1.50 | $0.750 | $3.75 | UP1 |
-| 48 | Grok 4.20 | xAI | closed | $1.56 | $1.25 | $2.50 | UP1 |
-| 49 | Gemini 3.8 Flash | Google | closed | $1.65 | $0.825 | $4.12 | UP1 |
-| 50 | GPT-6.1 Terra | OpenAI | closed | $2.00 | $1.00 | $5.00 | UP1 |
+| 45 | Amazon Ergo | Amazon | open | $1.50 | $1.00 | $3.00 | - |
+| 46 | Gemini 3.7 Flash | Google | closed | $1.50 | $0.750 | $3.75 | - |
+| 47 | Gemini 3.6 Flash | Google | closed | $1.50 | $0.750 | $3.75 | - |
+| 48 | Grok 4.20 | xAI | closed | $1.56 | $1.25 | $2.50 | - |
+| 49 | Gemini 3.8 Flash | Google | closed | $1.65 | $0.825 | $4.12 | - |
+| 50 | GPT-6.1 Terra | OpenAI | closed | $2.00 | $1.00 | $5.00 | - |
