@@ -2,7 +2,7 @@
 
 > LMArena Bradley-Terry score.
 
-> Snapshot: 2026-12-29 | 50 models
+> Snapshot: 2026-12-30 | 50 models
 
 | # | Model | Org | Weights | Arena | 95% CI | Votes | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -15,12 +15,12 @@
 | 7 | Claude Fable 5 | Anthropic | closed | 1,503.8 | 1500 ~ 1508 | 44,883 | - |
 | 8 | Claude Opus 5.5 | Anthropic | closed | 1,503.1 | 1498 ~ 1508 | 25,712 | - |
 | 9 | Claude Opus 4.6 | Anthropic | closed | 1,502.9 | 1500 ~ 1506 | 83,575 | - |
-| 10 | Claude Opus 4.7 | Anthropic | closed | 1,501.3 | 1498 ~ 1505 | 63,665 | UP1 |
-| 11 | Claude Fable 5.1 | Anthropic | closed | 1,500.3 | 1495 ~ 1505 | 28,335 | DOWN1 |
-| 12 | Gemini 4 Hydrogen | Google | closed | 1,498.3 | 1492 ~ 1504 | 16,636 | UP3 |
-| 13 | Gemini 3.8 Flash | Google | closed | 1,498.1 | 1495 ~ 1502 | 137,150 | DOWN1 |
-| 14 | Muse Spark 1.3 | Meta | closed | 1,497.9 | 1494 ~ 1502 | 42,087 | DOWN1 |
-| 15 | Gemini Helium | Google | closed | 1,496.2 | 1487 ~ 1506 | 5,494 | DOWN1 |
+| 10 | Claude Opus 4.7 | Anthropic | closed | 1,501.3 | 1498 ~ 1505 | 63,665 | - |
+| 11 | Claude Fable 5.1 | Anthropic | closed | 1,500.3 | 1495 ~ 1505 | 28,335 | - |
+| 12 | Gemini 4 Hydrogen | Google | closed | 1,498.3 | 1492 ~ 1504 | 16,636 | - |
+| 13 | Gemini 3.8 Flash | Google | closed | 1,498.1 | 1495 ~ 1502 | 137,150 | - |
+| 14 | Muse Spark 1.3 | Meta | closed | 1,497.9 | 1494 ~ 1502 | 42,087 | - |
+| 15 | Gemini Helium | Google | closed | 1,496.2 | 1487 ~ 1506 | 5,494 | - |
 | 16 | Claude Opus 5.6 | Anthropic | closed | 1,494.6 | 1485 ~ 1504 | 4,625 | - |
 | 17 | Muse Spark 1.2 | Meta | closed | 1,494.5 | 1489 ~ 1500 | 26,119 | - |
 | 18 | Claude Sonnet 5.6 | Anthropic | closed | 1,493.4 | 1484 ~ 1503 | 4,610 | - |
@@ -34,9 +34,9 @@
 | 26 | Gemini 3 Pro | Google | closed | 1,485.6 | 1482 ~ 1489 | 41,694 | - |
 | 27 | GPT-5.6 Sol | OpenAI | closed | 1,485.2 | 1481 ~ 1490 | 43,319 | - |
 | 28 | Qwen3.8 Max | Alibaba | closed | 1,484.7 | 1481 ~ 1489 | 52,192 | - |
-| 29 | Gemini 3.6 Flash | Google | closed | 1,482.7 | 1478 ~ 1487 | 34,926 | UP1 |
-| 30 | Claude Opus 4.8 | Anthropic | closed | 1,482.2 | 1478 ~ 1486 | 62,477 | UP1 |
-| 31 | GLM-5.3 | Z.AI | open | 1,481.8 | 1478 ~ 1486 | 45,747 | DOWN2 |
+| 29 | Gemini 3.6 Flash | Google | closed | 1,482.7 | 1478 ~ 1487 | 34,926 | - |
+| 30 | Claude Opus 4.8 | Anthropic | closed | 1,482.2 | 1478 ~ 1486 | 62,477 | - |
+| 31 | GLM-5.3 | Z.AI | open | 1,481.8 | 1478 ~ 1486 | 45,747 | - |
 | 32 | GPT-5.5 | OpenAI | closed | 1,481.2 | 1478 ~ 1485 | 67,560 | - |
 | 33 | MiMo V2.6 Pro | Xiaomi | open | 1,480.7 | 1471 ~ 1490 | 4,018 | - |
 | 34 | Gemini 3.5 Flash | Google | closed | 1,477.9 | 1474 ~ 1482 | 46,999 | - |
