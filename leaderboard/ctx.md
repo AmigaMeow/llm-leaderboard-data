@@ -2,7 +2,7 @@
 
 > Sorted by maximum context window.
 
-> Snapshot: 2026-12-30 | 50 models
+> Snapshot: 2026-12-31 | 50 models
 
 | # | Model | Org | Weights | Context | Arena | Blended | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -37,7 +37,7 @@
 | 29 | Kimi K3 | Moonshot AI | open | 1.0M | 1,487.6 | $4.12 | - |
 | 30 | GLM-5.3 | Z.AI | open | 1.0M | 1,481.8 | $0.447 | - |
 | 31 | Muse Ember 1.1 | Meta | closed | 1.0M | - | $0.140 | - |
-| 32 | Qwen4 35B A3B | Alibaba | open | 1.0M | - | $0.135 | - |
+| 32 | Qwen4 35B A3B | Alibaba | open | 1.0M | - | $0.052 | - |
 | 33 | MiMo V2.6 Flash | Xiaomi | open | 1.0M | 1,450.2 | $0.175 | - |
 | 34 | Amazon Ergo | Amazon | open | 1.0M | - | $1.50 | - |
 | 35 | GLM-5.2 | Z.AI | open | 1.0M | 1,475.5 | $1.35 | - |

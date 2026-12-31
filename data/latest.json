@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T12:20:05+00:00",
- "date": "2026-12-30",
+ "generated_at": "2026-12-31T12:20:07+00:00",
+ "date": "2026-12-31",
  "schema_version": 2,
  "sources": {
   "lmarena": {
@@ -19,7 +19,7 @@
    "metric": "task success rate (%)"
   }
  },
- "count": 114,
+ "count": 115,
  "models": [
   {
    "id": "anthropic/claude-fable-5.2",
@@ -890,8 +890,8 @@
    "arena_ci_high": null,
    "arena_votes": null,
    "arena_rank": null,
-   "price_in": 0.06,
-   "price_out": 0.36,
+   "price_in": 0.02,
+   "price_out": 0.15,
    "context_length": 1048576,
    "listed_at_iso": "2026-12-04",
    "agent_score": -0.98,
@@ -1756,8 +1756,8 @@
    "arena_ci_high": 1470.4,
    "arena_votes": 9443,
    "arena_rank": 68,
-   "price_in": 0.9,
-   "price_out": 1.7,
+   "price_in": 1.3,
+   "price_out": 2.6,
    "context_length": 1048576,
    "listed_at_iso": "2026-08-12"
   },
@@ -2048,6 +2048,22 @@
    "price_out": 2.5,
    "context_length": 262144,
    "listed_at_iso": "2026-08-12"
+  },
+  {
+   "id": "china-telecom-ai/xing4-1-flash",
+   "display_name": "Xing4.1-flash",
+   "org": "China Telecom AI",
+   "license": null,
+   "open_weights": null,
+   "arena_score": null,
+   "arena_ci_low": null,
+   "arena_ci_high": null,
+   "arena_votes": null,
+   "arena_rank": null,
+   "price_in": null,
+   "price_out": null,
+   "context_length": null,
+   "listed_at_iso": null
   },
   {
    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
