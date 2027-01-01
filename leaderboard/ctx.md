@@ -2,7 +2,7 @@
 
 > Sorted by maximum context window.
 
-> Snapshot: 2026-12-31 | 50 models
+> Snapshot: 2027-01-01 | 50 models
 
 | # | Model | Org | Weights | Context | Arena | Blended | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -27,12 +27,12 @@
 | 19 | Kimi K3.2 Flash | Moonshot AI | closed | 1.0M | 1,459.8 | $0.525 | - |
 | 20 | MiniMax-M4 | MiniMax | closed | 1.0M | 1,455.2 | $1.38 | - |
 | 21 | Kimi K3.1 Pro | Moonshot AI | open | 1.0M | 1,488.0 | $2.23 | - |
-| 22 | DeepSeek V4.1 Flash | DeepSeek | open | 1.0M | - | $0.098 | - |
+| 22 | DeepSeek V4.1 Flash | DeepSeek | open | 1.0M | - | $0.245 | - |
 | 23 | Hy4 | Tencent | closed | 1.0M | - | $0.625 | - |
 | 24 | GLM-5.4 | Z.AI | open | 1.0M | - | $2.15 | - |
 | 25 | Muse Wonder | Meta | closed | 1.0M | 1,513.5 | $8.00 | - |
 | 26 | Muse Spark 1.3 | Meta | closed | 1.0M | 1,497.9 | $2.00 | - |
-| 27 | Gemini 3.8 Flash | Google | closed | 1.0M | 1,498.1 | $1.65 | - |
+| 27 | Gemini 3.8 Flash | Google | closed | 1.0M | 1,498.1 | $3.30 | - |
 | 28 | MiMo V2.6 Pro | Xiaomi | open | 1.0M | 1,480.7 | $0.544 | - |
 | 29 | Kimi K3 | Moonshot AI | open | 1.0M | 1,487.6 | $4.12 | - |
 | 30 | GLM-5.3 | Z.AI | open | 1.0M | 1,481.8 | $0.447 | - |
@@ -42,7 +42,7 @@
 | 34 | Amazon Ergo | Amazon | open | 1.0M | - | $1.50 | - |
 | 35 | GLM-5.2 | Z.AI | open | 1.0M | 1,475.5 | $1.35 | - |
 | 36 | GLM-5.3 Flash | Z.AI | open | 1.0M | 1,474.9 | $0.119 | - |
-| 37 | Gemini 3.7 Flash | Google | closed | 1.0M | 1,490.4 | $1.50 | - |
+| 37 | Gemini 3.7 Flash | Google | closed | 1.0M | 1,490.4 | $3.00 | - |
 | 38 | MiniMax M3.1 Flash | MiniMax | open | 1.0M | - | $0.262 | - |
 | 39 | Muse Glimmer 1.5 | Meta | open | 1.0M | 1,449.7 | $0.525 | - |
 | 40 | Mistral Large 4 | Mistral | open | 1.0M | 1,424.2 | $1.05 | - |
@@ -53,6 +53,6 @@
 | 45 | Nemotron 3.5 Super VL | NVIDIA | open | 1.0M | 1,415.2 | $0.230 | - |
 | 46 | Inkling | Thinking Machines | open | 1.0M | 1,442.2 | $2.15 | - |
 | 47 | Muse Spark 1.1 | Meta | closed | 1.0M | 1,491.4 | $2.00 | - |
-| 48 | Gemini 3.6 Flash | Google | closed | 1.0M | 1,482.7 | $1.50 | - |
+| 48 | Gemini 3.6 Flash | Google | closed | 1.0M | 1,482.7 | $3.00 | - |
 | 49 | Gemini 3.5 Flash | Google | closed | 1.0M | 1,477.9 | $3.38 | - |
 | 50 | Gemini 3 Flash | Google | closed | 1.0M | 1,473.1 | $1.12 | - |

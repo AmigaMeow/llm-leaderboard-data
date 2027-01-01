@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T12:20:07+00:00",
- "date": "2026-12-31",
+ "generated_at": "2027-01-01T12:20:05+00:00",
+ "date": "2027-01-01",
  "schema_version": 2,
  "sources": {
   "lmarena": {
@@ -19,7 +19,7 @@
    "metric": "task success rate (%)"
   }
  },
- "count": 115,
+ "count": 116,
  "models": [
   {
    "id": "anthropic/claude-fable-5.2",
@@ -494,8 +494,8 @@
    "arena_ci_high": null,
    "arena_votes": null,
    "arena_rank": null,
-   "price_in": 0.05,
-   "price_out": 0.24,
+   "price_in": 0.13,
+   "price_out": 0.59,
    "context_length": 1048576,
    "listed_at_iso": "2026-09-10",
    "agent_score": 5.49,
@@ -670,8 +670,8 @@
    "arena_ci_high": 1501.5,
    "arena_votes": 137150,
    "arena_rank": 13,
-   "price_in": 0.825,
-   "price_out": 4.125,
+   "price_in": 1.65,
+   "price_out": 8.25,
    "context_length": 1048576,
    "listed_at_iso": "2026-09-02",
    "agent_score": 0.56,
@@ -706,7 +706,7 @@
   {
    "id": "x-ai/grok-4.7",
    "display_name": "Grok 4.7",
-   "org": "xAI",
+   "org": "SpaceX",
    "license": "Proprietary",
    "open_weights": false,
    "arena_score": 1443.5,
@@ -1066,8 +1066,8 @@
    "arena_ci_high": 1495.1,
    "arena_votes": 32702,
    "arena_rank": 22,
-   "price_in": 0.75,
-   "price_out": 3.75,
+   "price_in": 1.5,
+   "price_out": 7.5,
    "context_length": 1048576,
    "listed_at_iso": "2026-08-13",
    "agent_score": -4.97,
@@ -1564,8 +1564,8 @@
    "arena_ci_high": 1487.2,
    "arena_votes": 34926,
    "arena_rank": 31,
-   "price_in": 0.75,
-   "price_out": 3.75,
+   "price_in": 1.5,
+   "price_out": 7.5,
    "context_length": 1048576,
    "listed_at_iso": "2026-07-21"
   },
@@ -2051,7 +2051,7 @@
   },
   {
    "id": "china-telecom-ai/xing4-1-flash",
-   "display_name": "Xing4.1-flash",
+   "display_name": "Xing4.1-Flash",
    "org": "China Telecom AI",
    "license": null,
    "open_weights": null,
@@ -2192,6 +2192,22 @@
    "price_out": 50,
    "context_length": 1050000,
    "listed_at_iso": "2026-09-04"
+  },
+  {
+   "id": "spacex/grok-5-high",
+   "display_name": "Grok 5",
+   "org": "SpaceX",
+   "license": null,
+   "open_weights": null,
+   "arena_score": null,
+   "arena_ci_low": null,
+   "arena_ci_high": null,
+   "arena_votes": null,
+   "arena_rank": null,
+   "price_in": null,
+   "price_out": null,
+   "context_length": null,
+   "listed_at_iso": null
   },
   {
    "id": "subquadratic/subq-savant-1.5",

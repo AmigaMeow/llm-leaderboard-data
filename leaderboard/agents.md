@@ -2,7 +2,7 @@
 
 > arena.ai Agents task success rate (%) with 95% CI, CC BY 4.0.
 
-> Snapshot: 2026-12-31 | 50 models
+> Snapshot: 2027-01-01 | 50 models
 
 | # | Model | Org | Variant | Success Rate | 95% CI | Sessions | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
@@ -37,7 +37,7 @@
 | 29 | Muse Spark 1.3 | Meta | max | 1.04% | -0.1% ~ 2.2% | 60,512 | - |
 | 30 | Gemini 3.8 Flash | Google | high | 0.56% | -0.7% ~ 1.8% | 37,000 | - |
 | 31 | MiMo V2.6 Pro | Xiaomi | - | 0.52% | -0.1% ~ 1.2% | 90,240 | - |
-| 32 | Grok 4.7 | xAI | xhigh | 0.48% | -1.7% ~ 2.7% | 13,586 | - |
+| 32 | Grok 4.7 | SpaceX | xhigh | 0.48% | -1.7% ~ 2.7% | 13,586 | - |
 | 33 | Claude Sonnet 5 | Anthropic | high | 0.35% | -1.9% ~ 2.6% | 23,661 | - |
 | 34 | Qwen3.8 Max | Alibaba | - | 0.13% | -1.0% ~ 1.2% | 59,271 | - |
 | 35 | Kimi K3 | Moonshot AI | max | -0.11% | -1.1% ~ 0.9% | 99,784 | - |
