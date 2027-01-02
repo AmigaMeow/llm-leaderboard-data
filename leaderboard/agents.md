@@ -2,7 +2,7 @@
 
 > arena.ai Agents task success rate (%) with 95% CI, CC BY 4.0.
 
-> Snapshot: 2027-01-01 | 50 models
+> Snapshot: 2027-01-02 | 50 models
 
 | # | Model | Org | Variant | Success Rate | 95% CI | Sessions | Change |
 |---:|:---|:---|:---|:---|:---|:---|---:|
